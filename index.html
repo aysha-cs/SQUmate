@@ -2,22 +2,36 @@
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
     <title>SQUmate</title>
+    <!-- _____________ -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-     <link rel="stylesheet" type="text/css" href="indexStyle.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/fontawesome.min.css">
-    
+    <!-- Bootstrap online CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+     <!-- ___________________________________________ -->
+
+     <link rel="stylesheet"  href="indexStyle.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/fontawesome.min.css">  
+   
     
 </head>
 
 <body>
     <section class="header">
-        <nav>
-            <a href="index.html">
+        <nav class=" container-fluid d-flex align-items-center justify-content-between px-4 py-3">
+
+                      <!-- -------------  -->
+            <a href="index.html" class="flex-shrink-0">
                 <img src="images/logo.png" alt="SQUmate Logo">
             </a>
+               
+
+         
+                
+                   <!-- --------------------- -->
             <div class="nav-links">
-                <i class="fa fa-times"></i>
-                <ul>
+            
+                <ul class="d-flex flex-wrap justify-content-end align-items-center mb-0">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About us</a></li>
                     <li><a href="contact.html">Contact</a></li>
@@ -26,7 +40,7 @@
                     <li><a href="events.html">Events & Clubs</a></li>
                 </ul>
             </div>
-            <i class="fa fa-bars"></i>
+
         </nav>
         
 <div class="text-box">
@@ -36,31 +50,42 @@
 
     </section>
 
-    <section class="welcome">
+     <section class="welcome">
+        <div class="container-fluid  welcome-box"  >
         <h3>Welcome to <i>SQUmate</i></h3>
         <p>University life can be challenging when students need to manage classes, assignments, exams, and campus resources across different platforms. SQUmate is a 	student companion website designed to bring useful academic tools and university resources together in one convenient place.</p>
     <p>Our goal is to help students organize their semester, track their academic progress, manage deadlines, and discover campus services and events more easily.</p>
     <p style="font-style: italic;">Everything you need to organize your university life, in one place.</p>
 
+
+        </div>
+    
     </section>
 
-    <section class="services">
+
+
+    
+    <section class="container-fluid services">
         <h2 style="color:#292b3a">Explore Our Services</h2>
         
-        <div class="row">
-            <div class="services-col">
+        <div class="row text-center">
+            <div class="col-md-4">
                 <img src="images/academic tools icon.png" alt="graduation-cap icon">
                 <h4 style="color:#292b3a">Academic Tools</h4>
                 <p>includes the semester planner, attendance tracker, GPA calculator, and task list</p>
             </div>
 
-            <div class="services-col">
-                <img src="images/Events & clubs icon.png" alt="calender icon">
-                <h4 style="color:#292b3a">Events & Clubs</h4>
-                <p>includes upcoming, ongoing, and past events</p>
+            <div class="col-md-4">
+                <a href="/events.html">
+                     <img src="images/Events & clubs icon.png" alt="calender icon">
+                    <h4 style="color:#292b3a">Events & Clubs</h4>
+                </a>
+
+                 <p>includes upcoming, ongoing, and past events</p>
+               
             </div>
 
-            <div class="services-col">
+            <div class="col-md-4">
                 <img src="images/Campus resources icon.png" alt="book icon">
                 <h4 style="color:#292b3a">Campus Resources</h4>
                 <p>includes SQU services Directory and simple campus map</p>
@@ -68,6 +93,9 @@
 
         </div>
     </section>
+
+
+
 
  
 <footer>

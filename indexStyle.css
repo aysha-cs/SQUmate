@@ -3,8 +3,16 @@
     padding: 0;
     box-sizing: border-box;
 }
+.doppio-one-regular {
+  font-family: "Doppio One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
 body{
     font-family: Arial, sans-serif;
+    margin: 0;
+
 }
 
 .header{
@@ -34,6 +42,7 @@ nav img{
 .nav-links{
     flex: 1;
     text-align: right;
+    font-size: x-small;
   
 }
 
@@ -83,69 +92,63 @@ nav img{
     font-size: 14px;
     color:#ffffff
 }
-nav .fa{
-    display: none;
-}
-@media(max-width: 700px){
-  .text-box h1{
-    font-size: 20px; 
-    }  
-    .nav-links ul li{
-        display: block;
-    }
-    .nav-links{
-        position: absolute;
-        background: #f44360;
-        height: 100vh;
-        width: 200px;
-        top:0;
-        right: -200px;
-        text-align: left;
-        z-index: 2;
 
-    }
-    nav .fa{
-        display: block;
-        color: #ffffff;
-        margin: 10px;
-        font-size: 22px;
-        cursor: pointer;
-    }
-    .nav-links ul{
-        padding: 30px;
-    }
+/* _________.fa and media deleated after bootsrap________ */
+/* ---edited welcome and its h p to correct the padding */
+
+.welcome {
+    margin: 0;
+    padding: 0;
+    background-color: #fff1e5;
 }
 
-.welcome{
-    background-image: url(images/beigebg.png);
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    padding-bottom: 40px;
+.welcome-box {
+    padding: 40px 15%;
+    margin: 0 auto;
 }
-.welcome h3{
-    width: auto;
-    text-align: left;
-    padding-top: 20px;
-    padding-left: 10px;
-    font-size: 30px;
+.welcome-box p{
+    font-size:smaller;
 }
-.welcome p{
-    width: auto;
-    text-align: left;
-    padding-top: 20px;
-    padding-left: 10px;
-}
+
+/* _________edited services_____ */
+
+
+
 
 .services{
-    background-image: url(images/babybluebg.png);
-    margin-top: 0;
+    background:#d1e7ff;
+    padding: 30px 0;
+    margin: 0;
+     text-decoration: none; /*remove defualt links look*/
 }
+.services a {
+    text-decoration: none;
+    color: inherit;
+}
+
 .services h2{
-    width: auto;
     text-align: center;
-    padding-top: 20px;
     font-size: 30px;
+    margin-bottom: 30px;
+    margin-top: 30px;
+     text-decoration: none; /*remove defualt links look*/
+}
+.services .row {
+    margin: 0;
+     text-decoration: none; /*remove defualt links look*/
+}
+
+.services .col-md-4{
+    padding:20px 20px
+    
+}
+
+.services .col-md-4 img {
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 15px;
 }
 
 .services h4{
@@ -160,31 +163,20 @@ nav .fa{
     padding-top: 20px;
     padding-left: 10px;
 }
-.row{
-    margin-top: 5%;
-    display: flex;
-    justify-content: space-between;
+
+
+/* ______________footer____________ */
+
+footer {
+    background: rgb(41, 43, 58);
+    color: white;
+    text-align: center;
+    padding: 35px;
+    font-weight: bold;
+    font-size: 20px;
 }
-
-.services-col{
-    flex-basis: 31%;
-    vertical-align: top;
-    border-radius: 10px;
-    margin-bottom: 5%;
-    padding: 20px 12px;
-    box-sizing: border-box;
-}
-
-.services-col img {
-    width: 150px;          
-    height: auto;   
-    transform: scale(1.3);      
-    object-fit: contain;  
-    margin-bottom: 0px;  
-    display: block;       
-    margin-left: auto;    
-    margin-right: auto;
-
+footer p {
+    margin: 0;
 }
 
 /* about us page---------also same for contact us ----------------------------------------------- */
@@ -205,36 +197,29 @@ nav .fa{
     margin-top: 105px;
     font-size: 48px;
     position: static;
+  
 }
 
 .about-content{
     background: #d1e5fc;
     padding: 60px 13% 70px;
 
+
 }
 
 
 .about-content h2 {
     margin-bottom: 22px;
+     font-family: "Doppio One", sans-serif;
 }
 
 .about-content p{
     margin-bottom: 20px;
-    line-height: 1;
+    line-height: 1.5;
 }
 
 .about-content h4 {
     margin-bottom: 20px;
+     font-family: "Doppio One", sans-serif;
 }
 
-footer {
-    background: rgb(41, 43, 58);
-    color: white;
-    text-align: center;
-    padding: 35px;
-    font-weight: bold;
-    font-size: 20px;
-}
-footer p {
-    margin: 0;
-}
