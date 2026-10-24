@@ -1,0 +1,325 @@
+  @import url("colors.css");
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.doppio-one-regular {
+  font-family: "Doppio One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+
+}
+
+.header{
+    min-height: 70vh;
+    width: 100%;
+    background: 
+    rgb(41, 43, 58);
+    /* background-position : center; 
+    background-size: cover;
+    position: relative; */
+/* if we added imge ..just thinking */
+
+}
+
+nav{
+    display: flex;
+    padding: 2% 6%;
+    justify-content: space-between;
+    align-items:center;
+}
+
+nav img{
+    width: 150px;
+    height: auto;
+}
+
+.nav-links{
+    flex: 1;
+    text-align: right;
+    font-size: x-small;
+  
+}
+
+.nav-links ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 1px 12px;
+    position: relative;
+}
+
+.nav-links ul li a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.nav-links ul li::after{
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: #fff1e5;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+}
+
+.nav-links ul li:hover::after{
+    width: 100%;
+}
+
+.text-box{
+    width: 90%;
+    color: #ffffff;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+}
+
+.text-box h1{
+    font-size: 62px; 
+}
+
+.text-box p{
+    margin: 10px 0 40px;
+    font-size: 14px;
+    color:#ffffff
+}
+
+/* _________.fa and media deleated after bootsrap________ */
+/* ---edited welcome and its h p to correct the padding */
+
+.welcome {
+    margin: 0;
+    padding: 0;
+    background-color: #fff1e5;
+}
+
+.welcome-box {
+    padding: 40px 15%;
+    margin: 0 auto;
+}
+.welcome-box p{
+    font-size:smaller;
+}
+
+/* _________edited services_____ */
+
+
+
+
+.services{
+    background:#d1e7ff;
+    padding: 30px 0;
+    margin: 0;
+
+}
+.services a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.services h2{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+    margin-top: 30px;
+
+}
+.services .row {
+    margin: 0;
+    
+}
+
+.services .col-md-4{
+    padding:20px 20px
+    
+}
+
+.services .col-md-4 img {
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+.services h4{
+    width: auto;
+    text-align: center;
+    padding-top: 20px;
+    font-size: 20px;
+}
+.services p{
+    width: auto;
+    text-align: center;
+    padding-top: 20px;
+    padding-left: 10px;
+}
+
+
+/* ______________footer____________ */
+
+footer {
+    background: rgb(41, 43, 58);
+    color: white;
+    text-align: center;
+    padding: 35px;
+    font-weight: bold;
+    font-size: 20px;
+}
+footer p {
+    margin: 0;
+}
+
+/* about us page---------also same for contact us ----------------------------------------------- */
+.sub-header{
+    height:460px;
+    min-height: 0;
+    width: 100%;
+    background: rgb(41, 43, 58);
+    color: #fff;
+    overflow: hidden;
+    
+}
+
+.sub-header h1 {
+    color: #fff;
+     text-align: center;
+     font-size: 48px;
+    margin-top: 105px;
+    font-size: 48px;
+    position: static;
+  
+}
+
+.about-content{
+    background: #d1e5fc;
+    padding: 60px 13% 70px;
+
+
+}
+
+
+.about-content h2 {
+    margin-bottom: 22px;
+     font-family: "Doppio One", sans-serif;
+}
+
+.about-content p{
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.about-content h4 {
+    margin-bottom: 20px;
+     font-family: "Doppio One", sans-serif;
+}
+
+
+/* _________resources page______________ */
+
+
+.resources{
+    background:var(--baby-blue);
+    padding: 30px 100px 0px 100px;
+    margin: 0px 30px 0px 30px;
+    overflow-x: clip;
+    
+
+}
+.resources .row {
+    margin: 0px 30px 0px 30px;
+    
+}
+
+.resources a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+
+.resources .col-md-4 , .resources .col-md-6{
+    padding:20px 20px;
+    min-width: 0;
+    
+}
+
+.resources .col-md-4 img , .resources .col-md-6 img {
+    max-width: 80%;
+    width: 100% ;
+    height: auto;
+    /* object-fit: contain; it doenst effect here i guess  */
+    display: block;
+    margin: 0 auto 15px;
+}
+
+
+
+.resources h4{
+    width: auto;
+    text-align: center;
+    padding-top: 20px;
+    font-size: 20px;
+    text-decoration: underline;
+}
+.resources p{
+    width: auto;
+    text-align: center;
+    padding-top: 20px;
+    padding-left: 10px;
+}
+
+
+/* ______________map___________ */
+
+
+.map{
+    background:var(--baby-blue);
+    padding: 30px 10px 30px 10px;
+    margin:0px;
+    overflow-x: clip;
+    
+
+}
+.map .row {
+    margin:0px;
+    
+}
+
+
+
+.map .col-md-12{
+    padding:20px 20px;
+    min-width: 0;
+    
+}
+
+.map .col-md-12 img  {
+    max-width: 80%;
+    width: 100% ;
+    height: auto;
+    
+    display: block;
+    margin: 0 auto 15px;
+}
+
+
+.map p{
+    width: auto;
+    text-align: center;
+    padding-top: 20px;
+    padding-left: 10px;
+}
+
+
