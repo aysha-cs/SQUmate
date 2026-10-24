@@ -1,3 +1,5 @@
+  @import url("colors.css");
+
 *{
     margin: 0;
     padding: 0;
@@ -119,7 +121,7 @@ nav img{
     background:#d1e7ff;
     padding: 30px 0;
     margin: 0;
-     text-decoration: none; /*remove defualt links look*/
+
 }
 .services a {
     text-decoration: none;
@@ -131,11 +133,11 @@ nav img{
     font-size: 30px;
     margin-bottom: 30px;
     margin-top: 30px;
-     text-decoration: none; /*remove defualt links look*/
+
 }
 .services .row {
     margin: 0;
-     text-decoration: none; /*remove defualt links look*/
+    
 }
 
 .services .col-md-4{
@@ -222,4 +224,102 @@ footer p {
     margin-bottom: 20px;
      font-family: "Doppio One", sans-serif;
 }
+
+
+/* _________resources page______________ */
+
+
+.resources{
+    background:var(--baby-blue);
+    padding: 30px 10px 30px 10px;
+    margin:0px;
+    overflow-x: clip;
+    
+
+}
+.resources .row {
+    margin: 0px 30px 0px 30px;
+    
+}
+
+.resources a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+
+.resources .col-md-4 , .resources .col-md-6{
+    padding:20px 20px;
+    min-width: 0;
+    
+}
+
+.resources .col-md-4 img , .resources .col-md-6 img {
+    max-width: 80%;
+    width: 100% ;
+    height: auto;
+    /* object-fit: contain; it doenst effect here i guess  */
+    display: block;
+    margin: 0 auto 15px;
+}
+
+
+
+.resources h4{
+    width: auto;
+    text-align: center;
+    padding-top: 20px;
+    font-size: 20px;
+    text-decoration: underline;
+}
+.resources p{
+    width: auto;
+    text-align: center;
+    padding-top: 20px;
+    padding-left: 10px;
+}
+
+
+/* ______________map___________ */
+
+
+.map{
+    background:var(--baby-blue);
+    padding: 30px 10px 30px 10px;
+    margin:0px;
+    overflow-x: clip;
+    
+
+}
+.map .row {
+    margin:0px;
+    
+}
+
+
+
+.map .col-md-12{
+    padding:20px 20px;
+    min-width: 0;
+    
+}
+
+.map .col-md-12 img  {
+    max-width: 80%;
+    width: 100% ;
+    height: auto;
+    
+    display: block;
+    margin: 0 auto 15px;
+}
+
+
+.map p{
+    width: auto;
+    text-align: center;
+    padding-top: 20px;
+    padding-left: 10px;
+}
+
 
