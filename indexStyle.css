@@ -17,6 +17,16 @@ body{
 
 }
 
+/* Paragraphs Font */
+p {
+    font-family: "Times New Roman", serif;
+}
+
+/* Headings Font */
+h1, h2, h3, h4, h5, h6 {
+    font-family: Georgia, serif;
+}
+
 .header{
     min-height: 70vh;
     width: 100%;
@@ -218,7 +228,24 @@ footer {
 footer p {
     margin: 0;
 }
+footer a {
+    text-decoration: none;
+    color: inherit;
+}
 
+footer::after{
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: #fff;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+}
+
+footer:hover::after{
+    width: 50%;
+}
 /* about us page---------also same for contact us ----------------------------------------------- */
 .sub-header{
     height:460px;
@@ -239,6 +266,7 @@ footer p {
     position: static;
   
 }
+
 
 .about-content{
     background: #d1e5fc;
@@ -462,4 +490,422 @@ footer p {
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
+}
+
+/* home page regestration section */
+
+.home-login {
+    background-color: #f5eee6;
+    padding: 25px 5%;
+    color: #292b3a;
+}
+
+.home-login-content {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 25px 35px;
+    background-color: #ffffff;
+    border: 1px solid #e4d4c5;
+    border-radius: 14px;
+    box-sizing: border-box;
+}
+
+.home-login-content h2 {
+    text-align: center;
+    font-size: 26px;
+    margin: 0 0 6px;
+}
+
+.home-login-content > p {
+    text-align: center;
+    color: #666;
+    margin: 0 0 20px;
+}
+
+.home-login-content form {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    align-items: end;
+}
+
+.home-login-field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin: 0;
+    min-width: 0;
+}
+
+.home-login-field input {
+    width: 100%;
+    height: 43px;
+    padding: 10px 12px;
+    border: 1px solid #cfc4ba;
+    border-radius: 7px;
+    background-color: #fffdfb;
+    font: inherit;
+    box-sizing: border-box;
+}
+
+.home-login-content form button {
+    grid-column: 1 / -1;
+    width: 100%;
+    padding: 12px;
+    background-color: #292b3a;
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.home-login-content .home-login-note {
+    font-size: 13px;
+    margin: 12px 0 0;
+}
+
+/* Event Registration Section */
+
+.events-callout {
+    background-color: #f5eee6;
+    color: #292b3a;
+    text-align: center;
+    padding: 35px 25px;
+    margin: 35px auto;
+    width: 85%;
+    border-radius: 14px;
+    box-sizing: border-box;
+}
+
+.events-callout h2 {
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.events-callout p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.event-button {
+    display: inline-block;
+    background-color: #292b3a;
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.event-button:hover {
+    background-color: #484b61;
+}
+
+/* ===== Event Registration Page ===== */
+
+.event-registration-main {
+    background-color: #f5eee6;
+    width: 100%;
+    padding: 45px 7%;
+    box-sizing: border-box;
+    color: #292b3a;
+}
+
+.event-registration-main form {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border: 1px solid #e4d4c5;
+    border-radius: 14px;
+    box-sizing: border-box;
+}
+
+.event-registration-main fieldset {
+    border: 1px solid #e4d4c5;
+    border-radius: 10px;
+    padding: 24px;
+    margin: 0;
+}
+
+.event-registration-main legend {
+    font-size: 21px;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.registration-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.registration-field {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+}
+
+.registration-full {
+    grid-column: 1 / -1;
+}
+
+.registration-field > label,
+.registration-label {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.registration-field input:not([type="checkbox"]),
+.registration-field select,
+.registration-field textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cfc4ba;
+    border-radius: 7px;
+    background-color: #fffdfb;
+    font: inherit;
+    box-sizing: border-box;
+}
+
+.registration-field textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.registration-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px 25px;
+}
+
+.registration-options label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+}
+
+.event-registration-main input[type="checkbox"] {
+    accent-color: #292b3a;
+}
+
+.registration-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    max-width: 1000px;
+    margin: 25px auto 0;
+}
+
+.registration-actions button {
+    padding: 13px 22px;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.registration-actions button[type="submit"] {
+    background-color: #292b3a;
+    color: #ffffff;
+}
+
+.registration-actions button[type="reset"] {
+    background-color: #e8d9ca;
+    color: #292b3a;
+}
+
+.registration-actions button:hover {
+    opacity: 0.85;
+}
+
+.registration-back {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.registration-back a {
+    color: #292b3a;
+    font-weight: bold;
+}
+
+/* ===== Contact Page ===== */
+
+.contact-main {
+    width: 85%;
+    max-width: 1100px;
+    margin: 50px auto;
+    color: #292b3a;
+}
+
+.contact-intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.contact-intro h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.contact-intro p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #666;
+}
+
+.contact-main form {
+    background: #fff;
+    padding: 30px;
+    border: 1px solid #e4d4c5;
+    border-radius: 14px;
+    box-sizing: border-box;
+}
+
+.contact-main fieldset {
+    border: 1px solid #e4d4c5;
+    border-radius: 10px;
+    padding: 24px;
+    margin: 0 0 25px;
+}
+
+.contact-main legend {
+    font-size: 21px;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.contact-field {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+}
+
+.contact-full {
+    grid-column: 1 / -1;
+}
+
+.contact-field > label,
+.contact-label {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.contact-field input:not([type="radio"]):not([type="checkbox"]):not([type="file"]),
+.contact-field select,
+.contact-field textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cfc4ba;
+    border-radius: 7px;
+    font: inherit;
+    box-sizing: border-box;
+    background: #fffdfb;
+}
+
+.contact-field textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.contact-field input[type="file"] {
+    max-width: 100%;
+    padding: 8px 0;
+}
+
+.contact-choices {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 25px;
+}
+
+.contact-choices label,
+.contact-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+}
+
+.contact-main input[type="radio"],
+.contact-main input[type="checkbox"] {
+    accent-color: #292b3a;
+}
+
+.contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.contact-actions button {
+    padding: 13px 24px;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-actions button[type="submit"] {
+    background: #292b3a;
+    color: #fff;
+}
+
+.contact-actions button[type="reset"] {
+    background: #eee4da;
+    color: #292b3a;
+}
+
+.contact-actions button:hover {
+    opacity: 0.85;
+}
+
+@media (max-width: 650px) {
+    .contact-main {
+        width: 92%;
+        margin: 30px auto;
+    }
+
+    .contact-main form {
+        padding: 18px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-full {
+        grid-column: auto;
+    }
+}
+
+.contact-main {
+    background-color: #f5eee6;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 45px 7%;
+    box-sizing: border-box;
+}
+
+/* ______the id selector usage____ */
+#page-title {
+    text-align: center;
+    color: white;
 }
