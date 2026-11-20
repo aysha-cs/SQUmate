@@ -4,6 +4,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+     font-family: Georgia, serif;
 }
 .doppio-one-regular {
   font-family: "Doppio One", sans-serif;
@@ -36,20 +37,11 @@ h1, h2, h3, h4, h5, h6 {
     background-size: cover;
     position: relative; */
 /* if we added imge ..just thinking */
-
-}
-
-nav{
-    display: flex;
-    padding: 2% 6%;
-    justify-content: space-between;
-    align-items:center;
-    font-family: Georgia, serif;
 }
 
 nav img{
-    width: 150px;
-    height: auto;
+    width: 150px; 
+    height: auto; 
 }
 
 .nav-links{
@@ -147,8 +139,6 @@ nav img{
 /* ---edited welcome and its h p to correct the padding */
 
 .welcome {
-    margin: 0;
-    padding: 0;
     background-color: #fff1e5;
 }
 
