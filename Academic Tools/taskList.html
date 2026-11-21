@@ -55,6 +55,7 @@
                     <li class="dropdown-item"><a href="../Academic Tools/taskList.html">Task List</a></li>
                     <li class="dropdown-item"><a href="../Academic Tools/attendanceTracker.html">Attendance Tracker</a></li>
                     <li class="dropdown-item"><a href="../Academic Tools/gradesTracker.html">Grades Tracker</a></li>
+                    <li class="dropdown-item"><a href="../Academic Tools/calculate.html">Study Time Calculater</a></li>
                 </ul>
 
                         </div>
@@ -80,6 +81,7 @@
 
                     </li>
                     <li><a href="../events.html">Events & Clubs</a></li>
+                    <li><a href="../questionnaire.html">Questionnaire</a></li>
                 </ul>
             </div>
 
@@ -105,66 +107,34 @@
                               </tr>
                          </thead>
 
-                         <tbody>
-                              <tr class="table-info">
-                                   <td>Task1</td>
-                                   <td>time1</td>
-                                   <td>percentage1</td>
-                              </tr>
-
-
-                               <tr class="table-info">
-                                   <td>Task2</td>
-                                   <td>time2</td>
-                                   <td>percentage2</td>
-                              </tr>
-
-
-                              <tr class="table-info">
-                                   <td>Task3</td>
-                                   <td>time3</td>
-                                   <td>percentage3</td>
-                              </tr>
-
-                              <tr class="table-info">
-                                   <td>Task4</td>
-                                   <td>time4</td>
-                                   <td>percentage4</td>
-                              </tr>
-
-
-                              <tr class="table-info">
-                                   <td rowspan="3">Task4 (3 parts)</td>
-                                   <td>time4.1</td>
-                                   <td>percentage4.1</td>
-                              </tr>
-                              <tr class="table-info">
-                                   
-                                   <td>time4.2</td>
-                                   <td>percentage4.3</td>
-                              </tr>
-                              <tr class="table-info">
-                                   
-                                   <td>time4.3</td>
-                                   <td>percentage4.3</td>
-                              </tr>
-                              
-                              
+                         <tbody id="taskTableBody">
                          </tbody>
                     </table>
+                    <h3>Add New Task</h3>
+                    <form id="taskForm" onsubmit="addTask(event)">
+                         <input type="text" id="taskName" placeholder="TaskName" required/>
+                         <input type="date" id="taskDate" required/>
+
+                         <select id="taskStatus">
+                              <option value="Pending">Pending</option>
+                              <option value="Completed">Completed</option>
+                         </select>
+
+                         <button type="submit">Add Task</button>
+                    </form>
+
+                    <h3>Search Task</h3>
+                    <input type="text" id="searchTask" placeholder="Enter task name"/>
+                    <button type="button" onclick="searchTasks()">Search</button>
+
+                    <p id="searchResult"></p>
                  </div>
-
-
-
-
-
-
  
-<footer>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=squmate.admin@gmail.com">
-    Send us an email: [ squmate.admin@gmail.com ]</a>
-</footer>
-    
+     <footer>
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=squmate.admin@gmail.com">
+          Send us an email: [ squmate.admin@gmail.com ]</a>
+     </footer>
 
+     <script src="taskList.js"></script>
 </body>
 </html>

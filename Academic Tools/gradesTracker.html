@@ -55,6 +55,7 @@
                     <li class="dropdown-item"><a href="../Academic Tools/taskList.html">Task List</a></li>
                     <li class="dropdown-item"><a href="../Academic Tools/attendanceTracker.html">Attendance Tracker</a></li>
                     <li class="dropdown-item"><a href="../Academic Tools/gradesTracker.html">Grades Tracker</a></li>
+                    <li class="dropdown-item"><a href="../Academic Tools/calculate.html">Study Time Calculater</a></li>
                 </ul>
 
                         </div>
@@ -80,6 +81,7 @@
 
                     </li>
                     <li><a href="../events.html">Events & Clubs</a></li>
+                    <li><a href="../questionnaire.html">Questionnaire</a></li>
                 </ul>
             </div>
 
@@ -108,48 +110,40 @@
                 </tr>
             </thead>
 
-            <!-- body -->
-            <tbody>
-                <tr>
-                    <td>Project</td>
-                    <td>25</td>
-                    <td>30</td>
-                    <td>30%</td>
-                    <td>25%</td>
-                </tr>
-                <tr>
-                    <td>Midterm</td>
-                    <td>16</td>
-                    <td>20</td>
-                    <td>20%</td>
-                    <td>16%</td>
-                </tr>
-                <tr>
-                    <td>Quizzes</td>
-                    <td>8</td>
-                    <td>10</td>
-                    <td>10%</td>
-                    <td>8%</td>
-                </tr>
-                <tr>
-                    <td>Final Exam</td>
-                    <td>—</td>
-                    <td>40</td>
-                    <td>40%</td>
-                    <td>—</td>
-                </tr>
+            <!-- table body -->
+            <tbody id = "gradesTableBody">
             </tbody>
 
             <tfoot>
                 <tr class="table-info">
                     <th colspan="3">Total Course Weight</th>
-                    <th>100%</th>
-                    <td>49% earned so far</td>
+                    <th id = "totalWeight">0%</th>
+                    <td id = "totalScore">0% earned so far</td>
                 </tr>
             </tfoot>
         </table>
 
+        <h3 class = "mt-4">Add New Grade</h3>
 
+        <form id = "gradeForm" onsubmit = "addGrade(event)">
+            <input type = "text" id = "assessment" class = "form-control mb-2" placeholder = "Assessment Name" required = "required"/>
+
+            <input type = "number" id = "mark" class = "form-control mb-2" placeholder = "Your Marks" min = "0" step = "any" required = "required"/>
+
+            <input type = "number" id = "totalMarks" class = "form-control mb-2" placeholder = "Total Marks" min = "0.01" step = "any" required = "required"/>
+
+            <input type = "number" id = "weight" class = "form-control mb-2" placeholder = "weight (%)" min = "0" max = "100" step = "any" required = "required"/>
+
+            <button type = "submit" class = "btn btn-primary">Add Grade</button>
+        </form>
+
+        <h3 class = "mt-4">Search Grade</h3>
+
+        <input type = "text" id = "searchGrade" class = "form-control mb-2" placeholder = "Enter Assessment Name"/>
+
+        <button type = "button" class = "btn btn-primary" onclick = "searchGrades()">Search</button>
+
+        <p id="gradeSearchResult" class = "mt-2"></p>
 
 </section>
 
@@ -159,18 +153,13 @@
          <p style="font-weight: bolder;">Note:those are just examples.</p>
         <p>Note: The interactive features on this page require programming and cannot be fully implemented using Google Sites alone. They will be developed in the final version of SQUmate. This prototype is intended to demonstrate the website’s overall design, layout, and functionality concept.</p>
     </section>
-
-
- 
-
-
-
  
 <footer>
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=squmate.admin@gmail.com">
     Send us an email: [ squmate.admin@gmail.com ]</a>
 </footer>
-    
+
+    <script src = "gradeTracker.js"></script>
 
 </body>
 </html>

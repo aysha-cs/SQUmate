@@ -55,6 +55,7 @@
                     <li class="dropdown-item"><a href="../Academic Tools/taskList.html">Task List</a></li>
                     <li class="dropdown-item"><a href="../Academic Tools/attendanceTracker.html">Attendance Tracker</a></li>
                     <li class="dropdown-item"><a href="../Academic Tools/gradesTracker.html">Grades Tracker</a></li>
+                    <li class="dropdown-item"><a href="../Academic Tools/calculate.html">Study Time Calculater</a></li>
                 </ul>
 
                         </div>
@@ -80,6 +81,7 @@
 
                     </li>
                     <li><a href="../events.html">Events & Clubs</a></li>
+                    <li><a href="../questionnaire.html">Questionnaire</a></li>
                 </ul>
             </div>
 
@@ -91,8 +93,55 @@
 
     </section>
 
-      <section class="about-content">
-        <p>Note: The interactive features on this page require programming and cannot be fully implemented using Google Sites alone. They will be developed in the final version of SQUmate. This prototype is intended to demonstrate the website’s overall design, layout, and functionality concept.</p>
+      <section class="container my-5">
+        <h2 class = "mb-4">Attendance Tracker</h2>
+
+        <table class = "table table-striped table-bordered table-hover text-center align-middle">
+            <thead class = "table-dark">
+                <tr>
+                    <th>Course</th>
+                    <th>Total Classes</th>
+                    <th>Attended</th>
+                    <th>Attendance (%)</th>
+                </tr>
+            </thead>
+
+            <tbody id = "attendanceTableBody">
+            </tbody>
+        </table>
+
+        <h3 class = "mt-4">Add New Course</h3>
+
+        <form id = "attendanceForm" onsubmit = "addAttendance(event)">
+
+            <input 
+                type="text" id="courseName"
+               class="form-control mb-2"
+               placeholder="Course Name" required="required" />
+
+            <input 
+                type="number" id="totalClasses"
+                class="form-control mb-2"
+                placeholder="Total Classes" min="1" required="required" />
+
+            <input 
+                type="number" id="attendedClasses"
+               class="form-control mb-2"
+               placeholder="Attended Classes" min="0" required="required" />
+
+            <button type = "submit" class = "btn btn-primary">Add Course</button>
+        </form>
+
+        <h3 class = "mt-4">Search Course</h3>
+
+        <input 
+            type="text" id="searchAttendance"
+            class="form-control mb-2"
+            placeholder="Enter Course Name" />
+        
+        <button type = "button" class = "btn btn-primary" onclick = "searchAttendance()">Search</button>
+
+        <p id = "attendanceSearchResult" class = "mt-2"></p>
     </section>
 
 
@@ -105,7 +154,8 @@
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=squmate.admin@gmail.com">
     Send us an email: [ squmate.admin@gmail.com ]</a>
 </footer>
-    
+
+<script src="attendanceTracker.js"></script>
 
 </body>
 </html>

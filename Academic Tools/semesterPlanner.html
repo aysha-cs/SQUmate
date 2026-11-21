@@ -55,6 +55,7 @@
                     <li class="dropdown-item"><a href="../Academic Tools/taskList.html">Task List</a></li>
                     <li class="dropdown-item"><a href="../Academic Tools/attendanceTracker.html">Attendance Tracker</a></li>
                     <li class="dropdown-item"><a href="../Academic Tools/gradesTracker.html">Grades Tracker</a></li>
+                    <li class="dropdown-item"><a href="../Academic Tools/calculate.html">Study Time Calculater</a></li>
                 </ul>
 
                         </div>
@@ -80,6 +81,7 @@
 
                     </li>
                     <li><a href="../events.html">Events & Clubs</a></li>
+                    <li><a href="../questionnaire.html">Questionnaire</a></li>
                 </ul>
             </div>
 
@@ -97,181 +99,68 @@
 
 
      <h3>UPCOMING TASKS</h3>
-                    <table class="table table-striped table-bordered table-hover">
-                       <thead>
-    <tr>
-        <th colspan="8">Semester Task Calendar</th>
-    </tr>
-    <tr>
-        <th>Week</th>
-        <th>Sun</th>
-        <th>Mon</th>
-        <th>Tue</th>
-        <th>Wed</th>
-        <th>Thu</th>
-        <th>Fri</th>
-        <th>Sat</th>
-    </tr>
-</thead>
+                    <table class="table table-striped table-bordered table-hover text-center align-middle">
 
-                         <tbody>
-                              <tr class="table-info">
-                                   <td>week 2</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                              </tr>
+    <thead class="table-dark">
+        <tr>
+            <th>Week</th>
+            <th>Sunday</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+            <th>Thursday</th>
+            <th>Friday</th>
+            <th>Saturday</th>
+        </tr>
+    </thead>
 
+    <tbody id="plannerTableBody">
+    </tbody>
 
-                               <tr class="table-info">
-                                   <td>week 3</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                              </tr>
+</table>
+    <h3 class="mt-4">Add Weekly Tasks</h3>
+    <form id="plannerForm" onsubmit="addWeek(event)">
 
+    <input type="number" id="weekNumber"
+           class="form-control mb-2"
+           placeholder="Week Number" min="1" required="required" />
 
-                              <tr class="table-info">
-                                   <td>week 4</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                              </tr>
+    <input type="text" id="sun"
+           class="form-control mb-2" placeholder="Sunday Tasks" />
 
-                              <tr class="table-info">
-                                  <td>week 5</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                              </tr>
+    <input type="text" id="mon"
+           class="form-control mb-2" placeholder="Monday Tasks" />
 
-                               <tr class="table-info">
-                                   <td>week 6</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                              </tr>
+    <input type="text" id="tue"
+           class="form-control mb-2" placeholder="Tuesday Tasks" />
 
-                              <tr class="table-info">
-                                  <td>week 7</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                              </tr>
+    <input type="text" id="wed"
+           class="form-control mb-2" placeholder="Wednesday Tasks" />
 
-                               <tr class="table-info">
-                                   <td>week 8</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                              </tr>
+    <input type="text" id="thu"
+           class="form-control mb-2" placeholder="Thursday Tasks" />
 
-                              <tr class="table-info">
-                                  <td>week 9</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                              </tr>
+    <input type="text" id="fri"
+           class="form-control mb-2" placeholder="Friday Tasks" />
 
-                               <tr class="table-info">
-                                   <td>week 10</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                              </tr>
+    <input type="text" id="sat"
+           class="form-control mb-2" placeholder="Saturday Tasks" />
 
-                              <tr class="table-info">
-                                  <td>week 11</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                              </tr>
+    <button type="submit" class="btn btn-primary">
+        Add Week
+    </button>
+</form>
 
-                               <tr class="table-info">
-                                   <td>week 12</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                              </tr>
+<h3 class="mt-4">Search Weekly Tasks</h3>
 
-                              <tr class="table-info">
-                                  <td>week 13</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                              </tr>
+<input type="number" id="searchWeek"
+       class="form-control mb-2"
+       placeholder="Enter Week Number" min="1" />
 
-                               <tr class="table-info">
-                                   <td>week 14</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                                   <td>tasks</td>
-                              </tr>
+<button type="button" class="btn btn-primary"
+        onclick="searchWeeks()">Search</button>
 
-                              
-
-
-                         </tbody>
-                    </table>
-                 </div>
-
-
-
-
-
-
+<p id="weekSearchResult" class="mt-2"></p>
 
  
 <footer>
@@ -279,6 +168,7 @@
     Send us an email: [ squmate.admin@gmail.com ]</a>
 </footer>
     
+<script src = "semesterPlanner.js"></script>
 
 </body>
 </html>
