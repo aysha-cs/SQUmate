@@ -8,93 +8,118 @@
 
     <!-- Bootstrap online CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
-    
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-     <!-- ___________________________________________ -->
 
-     <link rel="stylesheet"  href="../indexStyle.css" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+     <!-- ____________________our css_______________________ -->
+     <link rel="stylesheet"  href="../css/bootstrap.min.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/fontawesome.min.css">  
-    <!-- fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Doppio+One&display=swap" rel="stylesheet">
    
     
 </head>
 
-<body>
-    <section class="header">
-        <nav class=" container-fluid d-flex align-items-center justify-content-between px-4 py-3">
+<body class="m-0">
+    <!-- nav bar -->
+<nav class="navbar navbar-expand-lg  ">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand d-flex align-items-center fw-bold text-white fs-4" 
+    href="../index.html">
+        <img class="img-fluid" width="200" height="200"  
+        src="../images/logo.png"alt="SQUmate logo"/>
+    </a>
 
-                      <!-- -------------  -->
-            <a href="../index.html" class="flex-shrink-0">
-                <img src="../images/logo.png" alt="SQUmate Logo">
-            </a>
-               
+    <button class="navbar-toggler bg-white" type="button"
+     data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+       aria-expanded="false"
+        aria-label="Toggle navigation"
+         >
+      <span class="navbar-toggler-icon"></span>
 
-         
-                
-                   <!-- --------------------- -->
-            <div class="nav-links">
-            
-                <ul class="d-flex flex-wrap justify-content-end align-items-center mb-0">
-                    <li><a href="../index.html">Home</a></li>
-                    <li><a href="../about.html">About us</a></li>
-                    <li><a href="../contact.html">Contact</a></li>
-                         <!-- ____________the acadimic tools _________ -->
-                    <li>
+    </button>
+     
 
-                         <div class="dropdown" >
-                <button type="button" class="btn dropdown-toggle text-white"   
-                data-bs-toggle="dropdown">
-                Academic Tools
-                </button>
-                <ul class="dropdown-menu text-dark">
-                    <li class="dropdown-item"><a href="../Academic Tools/GPAcalc.html">GPA Calculator</a></li>
-                    <li class="dropdown-item"><a href="../Academic Tools/semesterPlanner.html">Semester Planner</a></li>
-                    <li class="dropdown-item"><a href="../Academic Tools/taskList.html">Task List</a></li>
-                    <li class="dropdown-item"><a href="../Academic Tools/attendanceTracker.html">Attendance Tracker</a></li>
-                    <li class="dropdown-item"><a href="../Academic Tools/gradesTracker.html">Grades Tracker</a></li>
-                    <li class="dropdown-item"><a href="../Academic Tools/calculate.html">Study Time Calculater</a></li>
-                </ul>
 
-                        </div>
+    <div class="collapse navbar-collapse justify-content-end " id="navbarNav">
+        <div class="navbar-nav">
 
-                    </li>
-
-                    <!-- ____________the campus resources _________ -->
-
-                    <li>
-
-                         <div class="dropdown" >
-                <button type="button" class="btn dropdown-toggle text-white"   
-                data-bs-toggle="dropdown">
-                 Campus resources
-                </button>
-                <ul class="dropdown-menu text-dark">
-                    <li class="dropdown-item"><a href="../Campus Resources/campusResources.html">Campus Resources </a></li>
-                    <li class="dropdown-item"><a href="../Campus Resources/simpleCampusMap.html">Simple Campus Map</a></li>
-                    
-                </ul>
-
-                        </div>
-
-                    </li>
-                    <li><a href="../events.html">Events & Clubs</a></li>
-                    <li><a href="../questionnaire.html">Questionnaire</a></li>
-                </ul>
-            </div>
-
-        </nav>
         
-<div class="text-box">
-       <h1>Grades Tracker</h1>
+        <ul class="navbar-nav">
+        <li class="nav-item px-1 mx-1  ">
+          <a href="../index.html"   class="text-decoration-none text-white small">Home</a>
+        </li>
+        <li class="nav-item px-1 mx-1  ">
+          <a href="../about.html"  class="text-decoration-none text-white small ">About us</a>
+        </li>
+        <li class="nav-item px-1 mx-1  ">
+          <a href="../contact.html" class="text-decoration-none text-white small">Contact</a>
+        </li>
+
+        <!-- ____________the acadimic tools _________ -->
+       <li class="nav-item px-1 mx-1  ">
+        <div class="dropdown" >
+            <button type="button" class="btn dropdown-toggle text-white small"   
+                    data-bs-toggle="dropdown">
+                    Academic Tools
+            </button>
+
+            <ul class="dropdown-menu bg-dark ">
+                <li class="dropdown-item"><a href="GPAcalc.html"class="text-decoration-none text-white">GPA Calculator</a></li>
+                <li class="dropdown-item"><a href="semesterPlanner.html"class="text-decoration-none text-white">Semester Planner</a></li>
+                <li class="dropdown-item"><a href="taskList.html"class="text-decoration-none text-white">Task List</a></li>
+                <li class="dropdown-item"><a href="attendanceTracker.html" class="text-decoration-none text-white">Attendance Tracker</a></li>
+                <li class="dropdown-item"><a href="gradesTracker.html"class="text-decoration-none text-white">Grades Tracker</a></li>
+            </ul>
+
+        </div>
+
+    </li>
+
+    <!-- ____________the campus resources _________ -->
+
+   <li class="nav-item px-1 mx-1  "></li>
+
+        <div class="dropdown" >
+            <button type="button" class="btn dropdown-toggle text-white small"   
+            data-bs-toggle="dropdown">
+            Campus resources
+            </button>
+
+            <ul class="dropdown-menu bg-dark">
+                <li class="dropdown-item  "><a href="../Campus Resources/campusResources.html" class="text-decoration-none text-white " >Campus Resources </a></li>
+                <li class="dropdown-item  "><a href="../Campus Resources/simpleCampusMap.html" class="text-decoration-none text-white ">Simple Campus Map</a></li>
+                
+            </ul>
+
+        </div>
+
+    </li>
+    
+
+   <li class="nav-item px-1 mx-1">
+    <a href="../events.html" class="text-decoration-none text-white small ">Events & Clubs</a></li>
+
+    <li class="nav-item px-1 mx-1  ">
+          <a href="../questionnaire.html"   class="text-decoration-none text-white small">Questionnaire</a>
+        </li>
+
+      </ul>
+
+        </div>
+      
+    </div>
+  </div>
+</nav>
+<!-- ____________________________________________________________________________________
+-----------------------------------------  CONTENT----------------------------------------
+____________________________________________________________________________________________ -->
+<div class="container-fluid  p-5  my-bg text-white"  >
+    <h1 class="text-center fs-1">Grades Tracker</h1>
+    
     </div>
 
-    </section>
-
-    
-<section class="container my-5">
+  
+<section class="container  my-5 ">
     <h2 class="mb-4">Grade Tracker</h2>
 
   
@@ -148,18 +173,13 @@
 </section>
 
 
-
-    <section class="about-content">
-         <p style="font-weight: bolder;">Note:those are just examples.</p>
-        <p>Note: The interactive features on this page require programming and cannot be fully implemented using Google Sites alone. They will be developed in the final version of SQUmate. This prototype is intended to demonstrate the website’s overall design, layout, and functionality concept.</p>
-    </section>
- 
-<footer>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=squmate.admin@gmail.com">
+ <footer class=" p-4 m-0 fw-bold  text-center small">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=squmate.admin@gmail.com" class=" text-decoration-none text-white">
     Send us an email: [ squmate.admin@gmail.com ]</a>
 </footer>
-
-    <script src = "gradeTracker.js"></script>
-
+  <script src = "gradeTracker.js"></script>
 </body>
+
+
+
 </html>
