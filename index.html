@@ -69,6 +69,7 @@
                 <li class="dropdown-item"><a href="Academic Tools/taskList.html"class="text-decoration-none text-white">Task List</a></li>
                 <li class="dropdown-item"><a href="Academic Tools/attendanceTracker.html" class="text-decoration-none text-white">Attendance Tracker</a></li>
                 <li class="dropdown-item"><a href="Academic Tools/gradesTracker.html"class="text-decoration-none text-white">Grades Tracker</a></li>
+                <li class="dropdown-item"><a href="Academic Tools/calculate.html"class="text-decoration-none text-white">Study Time Calculator</a></li>
             </ul>
 
         </div>
@@ -103,6 +104,10 @@
           <a href="questionnaire.html"   class="text-decoration-none text-white small">Questionnaire</a>
         </li>
 
+    <li class="nav-item px-1 mx-1  ">
+          <a href="funpage.html"   class="text-decoration-none text-white small">Fun</a>
+        </li>
+
       </ul>
 
         </div>
@@ -134,7 +139,8 @@ ________________________________________________________________________________
         <h2>Welcome</h2>
         <p class="text-secondary">Log in to access your SQUmate student resources.</p>
 
-        <form action="https://httpbin.org/get" method="get">
+        <form action="https://httpbin.org/get" method="get"
+        class="needs-validation" novalidate>
             <div class="mb-3">
                 <label for="login_name" class="form-label">Full Name</label>
                 <input type="text" id="login_name" class="form-control"
@@ -146,12 +152,21 @@ ________________________________________________________________________________
                 <label for="login_email">Email Address</label>
                 <input type="email" id="login_email" class="form-control"
                        name="login_email" required="required" />
+                
+                <div class="invalid-feedback">
+                    Please enter a valid email address.
+                </div>
+
             </div>
 
             <div class="mb-3">
                 <label for="login_password">Password</label>
                 <input type="password" id="login_password" class="form-control"
                        name="login_password" required="required" />
+                
+                <div class="invalid-feedback">
+                    Please enter your password.
+                </div>
             </div>
 
             <button class="container-fluid bg-primary  p-2" type="submit">Log In</button>
@@ -200,11 +215,75 @@ ________________________________________________________________________________
         </div>
     </section>
 
+<!-- Explore More -->
+    <section class="container py-5 text-center">
+
+        <h2 class="mb-4">Explore More with SQUmate</h2>
+
+        <div class="row row-cols-1 row-cols-md-3 g-3 justify-content-center mt-2">
+
+            <div class="col">
+                <a href="questionnaire.html"
+                   class="d-block bg-body-tertiary rounded-3 p-4 text-dark text-decoration-none h-100">
+
+                    <h3 class="fs-4 mb-3">Questionnaire</h3>
+                    <p>
+                        Share your feedback and help us improve SQUmate.
+                    </p>
+                </a>
+            </div>
+
+            <div class="col">
+                <a href="Academic Tools/calculate.html"
+                   class="d-block bg-body-tertiary rounded-3 p-4 text-dark text-decoration-none h-100">
+
+                    <h3 class="fs-4 mb-3">Study Time Calculator</h3>
+                    <p>
+                        Plan your study hours and manage your time.
+                    </p>
+                </a>
+            </div>
+
+            <div class="col">
+                <a href="funpage.html"
+                   class="d-block bg-body-tertiary rounded-3 p-4 text-dark text-decoration-none h-100">
+
+                    <h3 class="fs-4 mb-3">Word Scramble Game</h3>
+                    <p>
+                        Take a break and enjoy a fun word game!
+                    </p>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+   <!-- Photo Gallery -->
+<section class="container text-center py-5">
+
+    <h2 class="fs-2 mb-2">SQU Campus</h2>
+
+    <p class="mb-4">
+        Explore life at Sultan Qaboos University
+    </p>
+
+    <img id="galleryImage"
+         src="images/gellary1.jpeg"
+         alt="SQU Campus Gallery"
+         class="img-fluid rounded-3 d-block mx-auto col-12 col-md-8" />
+
+</section>
+
+   <!-- Welcome Banner -->
+<div class="my-bg text-white overflow-hidden py-3 text-nowrap">
+    <p id="welcomeText" class="d-inline-block mb-0 fs-5"></p>
+</div>
 
  <footer class=" p-4 m-0 fw-bold  text-center small">
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=squmate.admin@gmail.com" class=" text-decoration-none text-white">
     Send us an email: [ squmate.admin@gmail.com ]</a>
 </footer>
+<script src="homeExtra.js"></script>
 </body>
 
 
