@@ -6,115 +6,150 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-     <!-- Bootstrap online CSS -->
+    <!-- Bootstrap online CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-     <!-- ___________________________________________ -->
-
-     <link rel="stylesheet"  href="indexStyle.css" />
+     <!-- ____________________our css_______________________ -->
+     <link rel="stylesheet"  href="css/bootstrap.min.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/fontawesome.min.css">  
-    <!-- fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Doppio+One&display=swap" rel="stylesheet">
    
     
 </head>
 
-<body>
-    <section class="sub-header">
-        <nav class=" container-fluid d-flex align-items-center justify-content-between px-4 py-3">
+<body class="m-0">
+    <!-- nav bar -->
+<nav class="navbar navbar-expand-lg  ">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand d-flex align-items-center fw-bold text-white fs-4" 
+    href="index.html">
+        <img class="img-fluid" width="200" height="200"  
+        src="images/logo.png"alt="SQUmate logo"/>
+    </a>
 
-                      <!-- -------------  -->
-            <a href="index.html" class="flex-shrink-0">
-                <img src="images/logo.png" alt="SQUmate Logo">
-            </a>
-               
+    <button class="navbar-toggler bg-white" type="button"
+     data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+       aria-expanded="false"
+        aria-label="Toggle navigation"
+         >
+      <span class="navbar-toggler-icon"></span>
 
-         
-                
-                   <!-- --------------------- -->
-             <div class="nav-links">
-            
-                <ul class="d-flex flex-wrap justify-content-end align-items-center mb-0">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About us</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                         <!-- ____________the acadimic tools _________ -->
-                    <li>
+    </button>
+     
 
-                         <div class="dropdown" >
-                <button type="button" class="btn dropdown-toggle text-white"   
-                data-bs-toggle="dropdown">
-                Academic Tools
-                </button>
-                <ul class="dropdown-menu text-dark">
-                    <li class="dropdown-item"><a href="Academic Tools/GPAcalc.html">GPA Calculator</a></li>
-                    <li class="dropdown-item"><a href="Academic Tools/semesterPlanner.html">Semester Planner</a></li>
-                    <li class="dropdown-item"><a href="Academic Tools/taskList.html">Task List</a></li>
-                    <li class="dropdown-item"><a href="Academic Tools/attendanceTracker.html">Attendance Tracker</a></li>
-                    <li class="dropdown-item"><a href="Academic Tools/gradesTracker.html">Grades Tracker</a></li>
-                </ul>
 
-                        </div>
+    <div class="collapse navbar-collapse justify-content-end " id="navbarNav">
+        <div class="navbar-nav">
 
-                    </li>
-
-                    <!-- ____________the campus resources _________ -->
-
-                    <li>
-
-                         <div class="dropdown" >
-                <button type="button" class="btn dropdown-toggle text-white"   
-                data-bs-toggle="dropdown">
-                 Campus resources
-                </button>
-                <ul class="dropdown-menu text-dark">
-                    <li class="dropdown-item"><a href="Campus Resources/campusResources.html">Campus Resources </a></li>
-                    <li class="dropdown-item"><a href="Campus Resources/simpleCampusMap.html">Simple Campus Map</a></li>
-                    
-                </ul>
-
-                        </div>
-
-                    </li>
-                    <li><a href="events.html">Events & Clubs</a></li>
-                </ul>
-            </div>
-
-        </nav>
         
-<h1>Contact Us</h1>
-    </section>
+        <ul class="navbar-nav">
+        <li class="nav-item px-1 mx-1  ">
+          <a href="index.html"   class="text-decoration-none text-white small">Home</a>
+        </li>
+        <li class="nav-item px-1 mx-1  ">
+          <a href="about.html"  class="text-decoration-none text-white small ">About us</a>
+        </li>
+        <li class="nav-item px-1 mx-1  ">
+          <a href="contact.html" class="text-decoration-none text-white small">Contact</a>
+        </li>
 
-    <main class="contact-main">
+        <!-- ____________the acadimic tools _________ -->
+       <li class="nav-item px-1 mx-1  ">
+        <div class="dropdown" >
+            <button type="button" class="btn dropdown-toggle text-white small"   
+                    data-bs-toggle="dropdown">
+                    Academic Tools
+            </button>
 
-        <div class="contact-intro">
-            <h2>Contact &amp; Feedback</h2>
-            <p>Send us your questions or suggestions.</p>
+            <ul class="dropdown-menu bg-dark ">
+                <li class="dropdown-item"><a href="Academic Tools/GPAcalc.html"class="text-decoration-none text-white">GPA Calculator</a></li>
+                <li class="dropdown-item"><a href="Academic Tools/semesterPlanner.html"class="text-decoration-none text-white">Semester Planner</a></li>
+                <li class="dropdown-item"><a href="Academic Tools/taskList.html"class="text-decoration-none text-white">Task List</a></li>
+                <li class="dropdown-item"><a href="Academic Tools/attendanceTracker.html" class="text-decoration-none text-white">Attendance Tracker</a></li>
+                <li class="dropdown-item"><a href="Academic Tools/gradesTracker.html"class="text-decoration-none text-white">Grades Tracker</a></li>
+            </ul>
+
         </div>
 
-        <form action="https://httpbin.org/get" method="get">
+    </li>
 
-            <fieldset>
-                <legend>Your Details</legend>
+    <!-- ____________the campus resources _________ -->
 
-                <div class="contact-grid">
+   <li class="nav-item px-1 mx-1  "></li>
 
-                    <div class="contact-field">
-                        <label for="full_name">Full Name</label>
-                        <input type="text" id="full_name"
-                               name="full_name" required="required" />
+        <div class="dropdown" >
+            <button type="button" class="btn dropdown-toggle text-white small"   
+            data-bs-toggle="dropdown">
+            Campus resources
+            </button>
+
+            <ul class="dropdown-menu bg-dark">
+                <li class="dropdown-item  "><a href="Campus Resources/campusResources.html" class="text-decoration-none text-white " >Campus Resources </a></li>
+                <li class="dropdown-item  "><a href="Campus Resources/simpleCampusMap.html" class="text-decoration-none text-white ">Simple Campus Map</a></li>
+                
+            </ul>
+
+        </div>
+
+    </li>
+    
+
+   <li class="nav-item px-1 mx-1">
+    <a href="events.html" class="text-decoration-none text-white small ">Events & Clubs</a></li>
+
+      </ul>
+
+        </div>
+      
+    </div>
+  </div>
+</nav>
+<!-- ____________________________________________________________________________________
+-----------------------------------------  CONTENT----------------------------------------
+____________________________________________________________________________________________ -->
+
+<div class="container-fluid  p-5  my-bg text-white"  >
+    <h1 class="text-center fs-1">Contact Us</h1>
+    </div>
+
+
+
+
+ <main class="my-bg3 w-100 p-5 ">
+       <div class="small text-center ">
+            <h5 class="px-2">Contact &amp; Feedback</h5>
+            <p class="px-2 text-secondary small">
+                Send us your questions or suggestions.
+            </p>
+        </div>
+        
+
+        <form action="https://httpbin.org/get" method="get" class="container p-5 my-0 bg-white  border rounded-2">
+            <fieldset class="">
+                <legend class="small p-1 m-0">Your Details</legend>
+
+                <div class="row g-4 ">
+
+                    <div class=" col-12 col-md-6">
+                        <div class=" border rounded-2  p-3 m-0">
+                            <label for="student_name" class="form-label ">Full Name</label>
+                            <input type="text" id="student_name" class="form-control"
+                                name="student_name" required="required" />
+                        </div>
                     </div>
 
-                    <div class="contact-field">
-                        <label for="student_email">Email</label>
-                        <input type="email" id="student_email"
-                               name="student_email" required="required" />
+                    <div class="col-12 col-md-6">
+                        <div class=" border rounded-2  p-3 m-0 ">
+                            <label for="student_email" class="form-label ">Email</label>
+                            <input type="email" id="student_email" class="form-control"
+                                name="student_email" required="required" />
+                        </div>
                     </div>
-
-                    <div class="contact-field">
+                    
+                <div class="col-12 col-md-6">
+                    <div class="border rounded-2  p-3 m-0">
                         <label for="contact_topic">Topic</label>
                         <select id="contact_topic" name="contact_topic"
                                 required="required">
@@ -123,59 +158,75 @@
                             <option value="academic">Academic Tools</option>
                             <option value="suggestion">Suggestion</option>
                             <option value="other">Other</option>
+                            
                         </select>
                     </div>
+                </div>
 
-                    <div class="contact-field contact-full">
-                        <span class="contact-label">Reply Method</span>
+                     <div class="col-12 col-md-12">
+                            <div class=" border rounded-2  p-3 m-0 ">
+                             <span class="contact-label">Reply Method</span>
 
-                        <div class="contact-choices">
-                            <label>
-                                <input type="radio" name="reply_method"
-                                       value="email" checked="checked" />
-                                Email
-                            </label>
+                                <div class="contact-choices">
+                                    <label class="form-label">
+                                        <input type="radio" name="reply_method"
+                                            value="email" checked="checked" class="form-radio-input"/>
+                                        Email
+                                    </label>
+                                </div>
+                            </div>
+                    </div>
+
+                    <div class="col-12 col-md-12">
+                        <div class=" border rounded-2  p-3 ">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea id="message" name="message"
+                                 class="form-control"
+                                  required="required"></textarea>
+                        </div>
+                    </div>
+                    
+                    <div class="col-12 col-md-12">
+                        <div  class=" border rounded-2  p-3 ">
+                            <label for="attachment" class="form-label" >Attach a File (Optional)</label>
+                            <input type="file" id="attachment"
+                                name="attachment" accept="image/*,.pdf" />
                         </div>
                     </div>
 
-                    <div class="contact-field contact-full">
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message"
-                                  required="required"></textarea>
-                    </div>
 
-                    <div class="contact-field contact-full">
-                        <label for="attachment">Attach a File (Optional)</label>
-                        <input type="file" id="attachment"
-                               name="attachment" accept="image/*,.pdf" />
+                    <div class="d-flex flex-wrap grap-3">
+                        <div class="form-check  ">
+                            <label class="form-check-label">
+                                <input type="checkbox" name="permission"
+                                    value="yes" 
+                                    class="form-check-input"/>
+                                I agree to be contacted by email.
+                            </label>
+                        </div>
                     </div>
-
-                    <div class="contact-field contact-full">
-                        <label class="contact-checkbox">
-                            <input type="checkbox" name="permission"
-                                   value="yes" />
-                            I agree to be contacted by email.
-                        </label>
-                    </div>
+           
 
                 </div>
             </fieldset>
 
-            <div class="contact-actions">
-                <button type="submit">Send Message</button>
-                <button type="reset">Clear Form</button>
+            <div class="container py-3 my-3">
+                <button type="submit" class="btn btn-lg btn-dark text-white">Submit Registration</button>
+                <button type="reset" class="btn btn-lg btn-secondary">Clear Form</button>
             </div>
-
         </form>
+
+        <p class="small text-center p-3 ">
+            <a href="events.html" class="text-decoration-underline text-center text-dark">Back to Events &amp; Clubs</a>
+        </p>
     </main>
 
-
- 
-<footer>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=squmate.admin@gmail.com">
+ <footer class=" p-4 m-0 fw-bold  text-center small">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=squmate.admin@gmail.com" class=" text-decoration-none text-white">
     Send us an email: [ squmate.admin@gmail.com ]</a>
 </footer>
-    
-
 </body>
+
+
+
 </html>
