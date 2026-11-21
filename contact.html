@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>SQUmate</title>
+    <!-- _____________ -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+     <!-- Bootstrap online CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+     <!-- ___________________________________________ -->
+
+     <link rel="stylesheet"  href="indexStyle.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/fontawesome.min.css">  
+    <!-- fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Doppio+One&display=swap" rel="stylesheet">
+   
+    
+</head>
+
+<body>
+    <section class="sub-header">
+        <nav class=" container-fluid d-flex align-items-center justify-content-between px-4 py-3">
+
+                      <!-- -------------  -->
+            <a href="index.html" class="flex-shrink-0">
+                <img src="images/logo.png" alt="SQUmate Logo">
+            </a>
+               
+
+         
+                
+                   <!-- --------------------- -->
+             <div class="nav-links">
+            
+                <ul class="d-flex flex-wrap justify-content-end align-items-center mb-0">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                         <!-- ____________the acadimic tools _________ -->
+                    <li>
+
+                         <div class="dropdown" >
+                <button type="button" class="btn dropdown-toggle text-white"   
+                data-bs-toggle="dropdown">
+                Academic Tools
+                </button>
+                <ul class="dropdown-menu text-dark">
+                    <li class="dropdown-item"><a href="Academic Tools/GPAcalc.html">GPA Calculator</a></li>
+                    <li class="dropdown-item"><a href="Academic Tools/semesterPlanner.html">Semester Planner</a></li>
+                    <li class="dropdown-item"><a href="Academic Tools/taskList.html">Task List</a></li>
+                    <li class="dropdown-item"><a href="Academic Tools/attendanceTracker.html">Attendance Tracker</a></li>
+                    <li class="dropdown-item"><a href="Academic Tools/gradesTracker.html">Grades Tracker</a></li>
+                    <li class="dropdown-item"><a href="Academic Tools/calculate.html">Study Time Calculater</a></li>
+                </ul>
+
+                        </div>
+
+                    </li>
+
+                    <!-- ____________the campus resources _________ -->
+
+                    <li>
+
+                         <div class="dropdown" >
+                <button type="button" class="btn dropdown-toggle text-white"   
+                data-bs-toggle="dropdown">
+                 Campus resources
+                </button>
+                <ul class="dropdown-menu text-dark">
+                    <li class="dropdown-item"><a href="Campus Resources/campusResources.html">Campus Resources </a></li>
+                    <li class="dropdown-item"><a href="Campus Resources/simpleCampusMap.html">Simple Campus Map</a></li>
+                    
+                </ul>
+
+                        </div>
+
+                    </li>
+                    <li><a href="events.html">Events & Clubs</a></li>
+                    <li><a href="questionnaire.html">Questionnaire</a></li>
+                    <li><a href="funpage.html">Fun Page</a></li>
+                </ul>
+            </div>
+
+        </nav>
+        
+<h1>Contact Us</h1>
+    </section>
+
+    <main class="contact-main">
+
+        <div class="contact-intro">
+            <h2>Contact &amp; Feedback</h2>
+            <p>Send us your questions or suggestions.</p>
+        </div>
+
+        <form action="https://httpbin.org/get" method="get">
+
+            <fieldset>
+                <legend>Your Details</legend>
+
+                <div class="contact-grid">
+
+                    <div class="contact-field">
+                        <label for="full_name">Full Name</label>
+                        <input type="text" id="full_name"
+                               name="full_name" required="required" />
+                    </div>
+
+                    <div class="contact-field">
+                        <label for="student_email">Email</label>
+                        <input type="email" id="student_email"
+                               name="student_email" required="required" />
+                    </div>
+
+                    <div class="contact-field">
+                        <label for="contact_topic">Topic</label>
+                        <select id="contact_topic" name="contact_topic"
+                                required="required">
+                            <option value="">Choose a topic</option>
+                            <option value="website">Website Issue</option>
+                            <option value="academic">Academic Tools</option>
+                            <option value="suggestion">Suggestion</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="contact-field contact-full">
+                        <span class="contact-label">Reply Method</span>
+
+                        <div class="contact-choices">
+                            <label>
+                                <input type="radio" name="reply_method"
+                                       value="email" checked="checked" />
+                                Email
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="contact-field contact-full">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message"
+                                  required="required"></textarea>
+                    </div>
+
+                    <div class="contact-field contact-full">
+                        <label for="attachment">Attach a File (Optional)</label>
+                        <input type="file" id="attachment"
+                               name="attachment" accept="image/*,.pdf" />
+                    </div>
+
+                    <div class="contact-field contact-full">
+                        <label class="contact-checkbox">
+                            <input type="checkbox" name="permission"
+                                   value="yes" />
+                            I agree to be contacted by email.
+                        </label>
+                    </div>
+
+                </div>
+            </fieldset>
+
+            <div class="contact-actions">
+                <button type="submit">Send Message</button>
+                <button type="reset">Clear Form</button>
+            </div>
+
+        </form>
+    </main>
+
+
+ 
+<footer>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=squmate.admin@gmail.com">
+    Send us an email: [ squmate.admin@gmail.com ]</a>
+</footer>
+    
+
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>SQUmate</title>
+    <!-- _____________ -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap online CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+     <!-- ___________________________________________ -->
+
+     <link rel="stylesheet"  href="indexStyle.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/fontawesome.min.css">  
+   
+    
+</head>
+
+<body class="fun-page">
+    <section class="header">
+        <nav class=" container-fluid d-flex align-items-center justify-content-between px-4 py-3">
+
+                      <!-- -------------  -->
+            <a href="index.html" class="flex-shrink-0">
+                <img src="images/logo.png" alt="SQUmate Logo">
+            </a>
+               
+
+         
+                
+                   <!-- --------------------- -->
+           
+            <div class="nav-links">
+            
+                <ul class="d-flex flex-wrap justify-content-end align-items-center mb-0">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+
+
+
+                    <!-- ____________the acadimic tools _________ -->
+                    <li>
+
+                         <div class="dropdown" >
+                <button type="button" class="btn dropdown-toggle text-white"   
+                data-bs-toggle="dropdown">
+                Academic Tools
+                </button>
+                <ul class="dropdown-menu text-dark">
+                    <li class="dropdown-item"><a href="Academic Tools/GPAcalc.html">GPA Calculator</a></li>
+                    <li class="dropdown-item"><a href="Academic Tools/semesterPlanner.html">Semester Planner</a></li>
+                    <li class="dropdown-item"><a href="Academic Tools/taskList.html">Task List</a></li>
+                    <li class="dropdown-item"><a href="Academic Tools/attendanceTracker.html">Attendance Tracker</a></li>
+                    <li class="dropdown-item"><a href="Academic Tools/gradesTracker.html">Grades Tracker</a></li>
+                    <li class="dropdown-item"><a href="Academic Tools/calculate.html">Study Time Calculater</a></li>
+                </ul>
+
+                        </div>
+
+                    </li>
+
+                    <!-- ____________the campus resources _________ -->
+
+                    <li>
+
+                         <div class="dropdown" >
+                <button type="button" class="btn dropdown-toggle text-white"   
+                data-bs-toggle="dropdown">
+                 Campus resources
+                </button>
+                <ul class="dropdown-menu text-dark">
+                    <li class="dropdown-item"><a href="Campus Resources/campusResources.html">Campus Resources </a></li>
+                    <li class="dropdown-item"><a href="Campus Resources/simpleCampusMap.html">Simple Campus Map</a></li>
+                    
+                </ul>
+
+                        </div>
+
+                    </li>
+                    
+
+
+                    <li><a href="events.html">Events & Clubs</a></li>
+                    <li><a href="questionnaire.html">Questionnaire</a></li>
+                    <li><a href="funpage.html">Fun Page</a></li>
+                </ul>
+            </div>
+
+        </nav>
+<main>
+<div class="text-box">
+        <h1>Word Scramble Game</h1>
+        <p style="font-style: italic;">Take a little break! Unscramble university-related words and collect points.</p>
+    </div>
+
+ <section class="game-card" aria-labelledby="game-title">
+            <div class="game-top">
+                <div>
+                    <span class="small-label">YOUR PROGRESS</span>
+                    <h2 id="game-title">Word <span id="wordNumber">1</span> <span class="muted">/ <span id="totalWords">6</span></span></h2>
+                </div>
+                <div class="score-box"><span class="small-label">YOUR SCORE</span><strong><span id="score">0</span> pts</strong></div>
+            </div>
+            <div class="progress-track" role="progressbar" aria-label="Game progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressTrack">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+            <div class="hint-box">
+                <span class="small-label">💡 HINT</span>
+                <p id="hint"></p>
+            </div>
+
+            <p class="section-label">Tap the letters to build your word</p>
+            <div class="answer-area" id="answer" aria-label="Your answer"></div>
+            <div class="letter-area" id="letters" aria-label="Scrambled letters"></div>
+
+            <p class="attempts" id="attempts">Attempts left: 3</p>
+            <p class="message" id="message" role="status" aria-live="polite"></p>
+
+            <div class="button-row">
+                <button type="button" class="btn btn-outline" id="clearButton">Clear</button>
+                <button type="button" class="btn btn-primary" id="checkButton">Check Answer</button>
+            </div>
+            <button type="button" class="btn btn-next" id="nextButton" hidden>Next Word →</button>
+            <button type="button" class="btn btn-next" id="restartButton" hidden>Play Again ↻</button>
+        </section>
+        <p class="bottom-note">A little fun between classes makes the day better</p>
+    </main>
+
+<footer>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=squmate.admin@gmail.com">
+    Send us an email: [ squmate.admin@gmail.com ]</a>
+</footer>
+    
+<script src="funpage.js"></script>
+</body>
+</html>
