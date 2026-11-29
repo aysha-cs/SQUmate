@@ -1,0 +1,76 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: Georgia, serif;
+}
+/* __________________________ */
+.navbar{
+    background:rgb(41, 43, 58);
+    /* background-position : center; 
+    background-size: cover;
+    position: relative; */
+/* if we added imge ..just thinking */
+}
+
+.dropdown-item:hover {
+    background-color: rgb(41, 43, 58);
+    color: white;
+}
+li::after{
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: #fff;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+}
+
+li:hover::after{
+    width: 99%;
+}
+
+/* ______________footer____________ */
+
+footer {
+    background: rgb(41, 43, 58);
+}
+
+footer::after{
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: #fff;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+}
+
+footer:hover::after{
+    width: 50%;
+}
+/* ____________________________________________________________________________________
+-----------------------------------------  CONTENTS----------------------------------------
+____________________________________________________________________________________________  */
+
+/* _____________welcoming_____________ */
+.my-bg {
+    background-color: rgb(41, 43, 58);
+}
+.my-bg2 {
+    background-color:  #FFF1E5;
+}
+.my-bg3 {
+    background-color:   #f5eee6;
+}
+
+.my-bg4 {
+    background-color: #D1E7FF;
+}
+.my-bg5 {
+    background-color: #fff1e5;
+}
+
+

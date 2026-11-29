@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>SQUmate</title>
+    <!-- _____________ -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap online CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+     <!-- ____________________our css_______________________ -->
+     <link rel="stylesheet"  href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/fontawesome.min.css">  
+   
+    
+</head>
+
+<body class="m-0">
+    <!-- nav bar -->
+<nav class="navbar navbar-expand-lg  ">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand d-flex align-items-center fw-bold text-white fs-4" 
+    href="index.html">
+        <img class="img-fluid" width="200" height="200"  
+        src="images/logo.png"alt="SQUmate logo"/>
+    </a>
+
+    <button class="navbar-toggler bg-white" type="button"
+     data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+       aria-expanded="false"
+        aria-label="Toggle navigation"
+         >
+      <span class="navbar-toggler-icon"></span>
+
+    </button>
+     
+
+
+    <div class="collapse navbar-collapse justify-content-end " id="navbarNav">
+        <div class="navbar-nav">
+
+        
+        <ul class="navbar-nav">
+        <li class="nav-item px-1 mx-1  ">
+          <a href="index.html"   class="text-decoration-none text-white small">Home</a>
+        </li>
+        <li class="nav-item px-1 mx-1  ">
+          <a href="about.html"  class="text-decoration-none text-white small ">About us</a>
+        </li>
+        <li class="nav-item px-1 mx-1  ">
+          <a href="contact.html" class="text-decoration-none text-white small">Contact</a>
+        </li>
+
+        <!-- ____________the acadimic tools _________ -->
+       <li class="nav-item px-1 mx-1  ">
+        <div class="dropdown" >
+            <button type="button" class="btn dropdown-toggle text-white small"   
+                    data-bs-toggle="dropdown">
+                    Academic Tools
+            </button>
+
+            <ul class="dropdown-menu bg-dark ">
+                <li class="dropdown-item"><a href="Academic Tools/GPAcalc.html"class="text-decoration-none text-white">GPA Calculator</a></li>
+                <li class="dropdown-item"><a href="Academic Tools/semesterPlanner.html"class="text-decoration-none text-white">Semester Planner</a></li>
+                <li class="dropdown-item"><a href="Academic Tools/taskList.html"class="text-decoration-none text-white">Task List</a></li>
+                <li class="dropdown-item"><a href="Academic Tools/attendanceTracker.html" class="text-decoration-none text-white">Attendance Tracker</a></li>
+                <li class="dropdown-item"><a href="Academic Tools/gradesTracker.html"class="text-decoration-none text-white">Grades Tracker</a></li>
+                <li class="dropdown-item"><a href="Academic Tools/calculate.html"class="text-decoration-none text-white">Study Time Calculator</a></li>
+            </ul>
+
+        </div>
+
+    </li>
+
+    <!-- ____________the campus resources _________ -->
+
+   <li class="nav-item px-1 mx-1  "></li>
+
+        <div class="dropdown" >
+            <button type="button" class="btn dropdown-toggle text-white small"   
+            data-bs-toggle="dropdown">
+            Campus resources
+            </button>
+
+            <ul class="dropdown-menu bg-dark">
+                <li class="dropdown-item  "><a href="Campus Resources/campusResources.html" class="text-decoration-none text-white " >Campus Resources </a></li>
+                <li class="dropdown-item  "><a href="Campus Resources/simpleCampusMap.html" class="text-decoration-none text-white ">Simple Campus Map</a></li>
+                
+            </ul>
+
+        </div>
+
+    </li>
+    
+
+   <li class="nav-item px-1 mx-1">
+    <a href="events.html" class="text-decoration-none text-white small ">Events & Clubs</a></li>
+
+    <li class="nav-item px-1 mx-1  ">
+          <a href="questionnaire.html"   class="text-decoration-none text-white small">Questionnaire</a>
+        </li>
+      </ul>
+
+    <li class="nav-item px-1 mx-1  ">
+          <a href="funpage.html"   class="text-decoration-none text-white small">Fun</a>
+        </li>
+
+      </ul>
+
+        </div>
+      
+    </div>
+  </div>
+</nav>
+<!-- ____________________________________________________________________________________
+-----------------------------------------  CONTENT----------------------------------------
+____________________________________________________________________________________________ -->
+<div class="container-fluid  p-5  my-bg text-white"  >
+    <h1 class="text-center fs-1">Questionnaire</h1>
+    
+    </div>
+
+            
+            <main class="container my-5">
+                
+            <div class="card shadow-sm mx-auto" style="max-width:800px">
+            <div class="card-body p-4">
+                <h2 class="mb-2">Help Us Improve SQUmate</h2>
+                <p class="text-secondary">Tell us what you think about the student tools and resources.</p>
+                <form id="feedbackForm" novalidate>
+                    <div class="mb-3">
+                        <label class="form-label" for="fullName">Full name</label>
+                        <input class="form-control" id="fullName" placeholder="e.g. Sara Ahmed"/>
+                        <div class="invalid-feedback" id="fullNameError"></div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="studentEmail">Student email</label>
+                            <input class="form-control" id="studentEmail" placeholder="name@student.squ.edu.om"/>
+                            <div class="invalid-feedback" id="studentEmailError"></div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="studentId">Student ID (6 digits)</label>
+                            <input class="form-control" id="studentId" placeholder="e.g. 123456"/>
+                            <div class="invalid-feedback" id="studentIdError"></div>
+                        </div>
+                            <fieldset class="mb-3">
+                                <legend class="fs-6">How useful is SQUmate?</legend>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="rating" id="great" value="Very useful"/>
+                                    <label class="form-check-label" for="great">Very useful</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="rating" id="okay" value="Somewhat useful"/>
+                                    <label class="form-check-label" for="okay">Somewhat useful</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="rating" id="low" value="Needs improvement"/>
+                                    <label class="form-check-label" for="low">Needs improvement</label>
+                                </div>
+                                <p class="text-danger small" id="ratingError"></p>
+                            </fieldset>
+                            <fieldset class="mb-3">
+                                <legend class="fs-6">Which tools do you use?</legend>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="gpa" value="GPA Calculator"/>
+                                    <label class="form-check-label" for="gpa">GPA Calculator</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="planner" value="Semester Planner"/>
+                                    <label class="form-check-label" for="planner">Semester Planner</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="tasks" value="Task List"/>
+                                    <label class="form-check-label" for="tasks">Task List</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="attendance" value="Attendance Tracker"/>
+                                    <label class="form-check-label" for="attendance">Attendance Tracker</label>
+                                </div>
+
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="grades" value="Grades Tracker"/>
+                                    <label class="form-check-label" for="grades">Grades Tracker</label>
+                                </div>
+                                
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="campresources" value="Campus Reasourses"/>
+                                    <label class="form-check-label" for="campresources">Campus Reasourses</label>
+                                </div>
+
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="map" value="Simple Campus Map"/>
+                                    <label class="form-check-label" for="map">Simple Campus Map</label>
+                                </div>
+
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="e&c" value="Events & Clubs"/>
+                                    <label class="form-check-label" for="e&c">Events & Clubs</label>
+                                </div>
+                                <p class="text-danger small" id="toolsError"></p>
+                            </fieldset>
+                            <div class="mb-3">
+                                <label for="comments" class="form-label">Suggestions (at least 10 characters)</label>
+                                <textarea id="comments" class="form-control" rows="4" placeholder="What should we improve?"></textarea>
+                                <div class="invalid-feedback" id="commentsError"></div>
+                            </div>
+                            <button class="btn btn-dark text-white" type="submit">Submit Feedback</button>
+                            <p id="feedbackResult" class="mt-3" role="status"></p>
+                        </form>
+                    </div>
+                </div>
+            </main>
+
+
+ <footer class=" p-4 m-0 fw-bold  text-center small">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=squmate.admin@gmail.com" class=" text-decoration-none text-white">
+    Send us an email: [ squmate.admin@gmail.com ]</a>
+</footer>
+<script src="questionnaire.js"></script>
+</body>
+
+
+
+</html>
