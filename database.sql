@@ -1,0 +1,66 @@
+-- create squmate database
+CREATE DATABASE squmate;
+USE squmate;
+-- --------------------- creating tables ---------------------
+
+-- create table for attendance in attendanceTracker.js
+CREATE TABLE attendance(
+    id INT PRIMARY KEY,
+    course VARCHAR(100) NOT NULL,
+    total INT NOT NULL,
+    attended INT NOT NULL,
+    CHECK (total > 0),
+    CHECK (attended >= 0 AND attended <= total)
+);
+
+-- create table for courses in gpaCalculator.js
+CREATE TABLE courses(
+    id INT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    credits INT NOT NULL,
+    grade CHAR(2) NOT NULL,
+    CHECK (credits > 0),
+    CHECK (grade IN ('A', 'A-', 'B+', 'B', 'B-', 'C+', 'C', 'C-', 'D+', 'D', 'F'))
+);
+
+-- create table for grades in gradeTracjer.js
+CREATE TABLE grades(
+    id INT PRIMARY KEY,
+    assessment VARCHAR(100) NOT NULL,
+    mark DECIMAL (5,2) NOT NULL,
+    totalMarks DECIMAL (5,2) NOT NULL,
+    weight DECIMAL (5,2) NOT NULL,
+    CHECK (totalMarks > 0),
+    CHECK (mark >= 0 AND mark <= totalMarks),
+    CHECK (weight > 0 AND weight <= 100)
+);
+
+
+-- --------------------- inserting records ---------------------
+
+-- insert records for attendance
+INSERT INTO attendance (id, course, total, attended) VALUES (1, 'Web Development', 20, 18);
+INSERT INTO attendance (id, course, total, attended) VALUES (2, 'Computer Organization', 24, 22);
+INSERT INTO attendance (id, course, total, attended) VALUES (3, 'Data Structure', 18, 16);
+INSERT INTO attendance (id, course, total, attended) VALUES (4, 'Database System', 20, 19);
+INSERT INTO attendance (id, course, total, attended) VALUES (5, 'Computer Networks', 16, 15);
+
+-- insert records for courses
+INSERT INTO courses (id, name, credits, grade) VALUES (1, 'Web Development', 3, 'A');
+INSERT INTO courses (id, name, credits, grade) VALUES (2, 'Computer Organization', 3, 'B+');
+INSERT INTO courses (id, name, credits, grade) VALUES (3, 'Data Structure', 3, 'A-');
+INSERT INTO courses (id, name, credits, grade) VALUES (4, 'Database System', 3, 'B');
+INSERT INTO courses (id, name, credits, grade) VALUES (5, 'Computer Networks', 3, 'A');
+
+-- insert records for grades
+INSERT INTO grades (id, assessment, mark, totalMarks, weight) VALUES (1, 'Quiz1', 8, 10, 10);
+INSERT INTO grades (id, assessment, mark, totalMarks, weight) VALUES (2, 'Quiz2', 9, 10, 10);
+INSERT INTO grades (id, assessment, mark, totalMarks, weight) VALUES (3, 'Project', 18, 20, 15);
+INSERT INTO grades (id, assessment, mark, totalMarks, weight) VALUES (4, 'Midterm', 25, 30, 25);
+INSERT INTO grades (id, assessment, mark, totalMarks, weight) VALUES (5, 'Final', 35, 40, 40);
+
+-- --------------------- display records ---------------------
+
+SELECT * FROM attendance;
+SELECT * FROM courses;
+SELECT * FROM grades;
