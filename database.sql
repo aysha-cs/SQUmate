@@ -5,7 +5,7 @@ USE squmate;
 
 -- create table for attendance in attendanceTracker.js
 CREATE TABLE attendance(
-    id INT PRIMARY KEY,
+    id INT PRIMARY KEY AUTO_INCREMENT, 
     course VARCHAR(100) NOT NULL,
     total INT NOT NULL,
     attended INT NOT NULL,
