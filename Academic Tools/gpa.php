@@ -60,7 +60,26 @@ public static function getCourse($result) { // static? bz we need to call fun di
 
 return $CourseList;
 }
-// 
+
+public static function calcGpa(array $courseList){
+    $totalPoints=0.0; $totalCredits=0;
+    foreach($courseList as $item){
+        // jst to be sure that they are clean if we type it manually in sql
+        $gradeKey=strtoupper(trim(   (string)$item->grade    ));
+        // self means from this class get a static thing like method or variable (here we want the array up thaare)
+        $points=self::$gradePoints[$gradeKey]??0.0 ;
+        $credits= (int) $item->credits ;
+
+        if ($credits>0){
+            $totalPoints+=($points*$credits);
+            $totalCredits+=$credits;
+        }
+        
+
+    }
+    if($totalCredits===0){return 0.0;}
+    return round($totalPoints / $totalCredits , 2);
+}
 
 public static function  displayCourses($CourseList){
 
@@ -122,7 +141,16 @@ public static function  searchCourse($conn){
       return "course not found.";
 }
 
-
+public static function  deleteCourse($conn){
+    // read from post
+    $courseName= (String)trim(($_POST['delcourseName'])??'');
+   if ($courseName !==''){
+      $courseSafe = mysqli_real_escape_string($conn, $courseName);
+   
+           $sql = " delete from courses where name='$courseSafe'";
+           mysqli_query($conn, $sql);}
+        
+}
   
 }//done class stuff
 
@@ -131,6 +159,8 @@ public static function  searchCourse($conn){
 if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     if (isset($_POST['addCourse'])) { Course::addCourse($conn);} 
     elseif (isset($_POST['searchCourse'])) { Course::searchCourse($conn); }
-}
+    elseif (isset($_POST['deleteCourse'])) { Course::deleteCourse($conn); }
+    }
+
 
 ?>

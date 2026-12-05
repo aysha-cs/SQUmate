@@ -1,8 +1,15 @@
-<?php include_once "gpa.php";
+<?php 
+include_once "gpa.php";
 $searchMsg ="";
 if ($_SERVER['REQUEST_METHOD']=='POST' && isset($_POST['searchCourse'])){
-    $searchMsg=Course::searchCourse($conn);
-} ?>
+    $searchMsg=Course::searchCourse($conn);}
+
+    $result=mysqli_query($conn , "select * from courses");
+    $CourseList= $result ? Course::getCourse($result) :[];
+    //if there is a result then go and get its courses otherwise its empty list
+
+    $gpaValue=Course::calcGpa($CourseList);
+    ?>
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
@@ -150,7 +157,9 @@ ________________________________________________________________________________
         </table>
 
         <h4 class = "mt-3">GPA:
-            <span id = "gpaResult">0:00</span>
+            <span id = "gpaResult">
+                <?php echo number_format($gpaValue ,2) ?>
+            </span>
         </h4>
 
         <h3 class = "mt-4">Add New Course</h3>
@@ -185,6 +194,21 @@ ________________________________________________________________________________
             </select>
 
             <button name="addCourse" type = "submit" class = "btn btn-primary">Add Course</button>
+
+        </form>
+
+        <h3 class = "mt-4">Delete Course</h3>
+
+<!-- removed onsubmit = "addAttendance(event) -->
+        <form id = "deletegpaForm" 
+        action="GPAcalc.php" method="post">
+
+            <input 
+            name="delcourseName"
+                type="text" id="delcourseName"
+               class="form-control mb-2"
+               placeholder="course Name" required="required" />
+            <button type = "submit" class = "btn btn-danger"  name='deleteCourse' >delete Course</button>
 
         </form>
 
