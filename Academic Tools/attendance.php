@@ -1,6 +1,14 @@
 <?php
 
 include "../db_connect.php";
+/*  reminder the sign and meaning :
+-> get a variable or method        ,from an obj
+:: get a Satic variable or method  , without need an obj
+. concacinate strings 
+=> associate a key with the value in an array like ['coursename'=> 'web'] [arraykey => value]
+ left??right   if the left there take it otherwise if null take the right 
+ put  l??'' or l??0  whren read from $_POST inside the methd wating the ueser to enter the value 
+ */
 
 
 class Attendance{
@@ -41,7 +49,7 @@ return $attendanceList;
 public static function  displayAttendance($attendanceList){
 
      foreach ($attendanceList as $item){
-        $attendance=round((($item->attended)/($item->total))*100);
+        $attendance=round((($item->attended)/($item->total))*100 ,2);
 
     echo " <tr>".
                 "<td>" . $item->course              . "</td>".
@@ -60,7 +68,7 @@ public static function  displayAttendance($attendanceList){
 
 public static function  addAttendance($conn){
     // read from post
-     $course= (string) trim($_POST['courseName']);
+     $course= (string) trim($_POST['courseName']??'');
      $total= (int)($_POST['totalClasses']);
      $attended = (int)($_POST['attendedClasses']);
 
@@ -75,7 +83,7 @@ public static function  addAttendance($conn){
 
 public static function  deleteAttendance($conn){
     // read from post
-    $courseName= (String)trim(($_POST['courseName']));
+    $courseName= (String)trim(($_POST['courseName'])??'');
    if ($courseName !==''){
       $courseSafe = mysqli_real_escape_string($conn, $courseName);
    
@@ -85,13 +93,27 @@ public static function  deleteAttendance($conn){
 }
 
 public static function  searchAttendance($conn){
-    $courseName= (String)strtolower(trim(($_POST['courseName'])));
-    $result=
-    if ($courseName === ''){
-       $result=  "Please enter a course name";
-       return;
-    }
-    result->textContent = "Course not found";
+    $search= (String)trim($_POST['searchCourseName']??'' );
+
+    if ($search === ''){ return  "Please enter a course name";}
+    
+      $searchSafe = mysqli_real_escape_string($conn, $search);
+   // % any chars befre or after
+           $sql = " select * from attendance where lower(course)like lower('%$searchSafe%') LIMIT 1"; 
+           $result=mysqli_query($conn, $sql);
+
+         // if quiry succsess and then we take/fetch one row from the quiry result ad assocuative arry that its keys are the cols 
+           if($result && $row = $result-> fetch_assoc()){
+          
+           $course= (string) $row['course'];
+           $total=  (int) $row['total'];
+           $attended = (int)  $row['attended'];
+           $attendance=round((($attended)/($total))*100 ,2 );
+
+           return $course. "-" . $attendance ."% Attendance"; }
+         
+           
+      return "course not found.";
 }
 
 

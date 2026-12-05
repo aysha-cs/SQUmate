@@ -1,4 +1,9 @@
-<?php include_once "attendance.php";?>
+<?php include_once "attendance.php";
+$searchMsg ="";
+if ($_SERVER['REQUEST_METHOD']=='POST' && isset($_POST['searchCourse'])){
+    $searchMsg=Attendance::searchAttendance($conn);
+}
+?>
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
@@ -194,16 +199,21 @@ ________________________________________________________________________________
         </form>
 
         <h3 class = "mt-4">Search Course</h3>
-
+         <form id = "searchAttendanceForm" 
+        action="attendanceTracker.php" method="post">
         <input 
-        name="courseName"
+
+        name="searchCourseName"
             type="text" id="searchAttendance"
             class="form-control mb-2"
             placeholder="Enter Course Name" />
         
-        <button type = "button" class = "btn btn-primary">Search</button>
-
-        <p id = "attendanceSearchResult" class = "mt-2"></p>
+        <button name="searchCourse" type = "submit" class = "btn btn-primary">Search</button>
+        </form>
+        <p id = "attendanceSearchResult" class = "mt-2">
+ <!-- htmlspecialchars conv the & and spical char to a save to write chars , ENT_QOUTES|ENT_XML1 convert the quot marks '' "" to save to write in html -->
+            <?php echo htmlspecialchars($searchMsg , ENT_QUOTES|ENT_XML1 , 'UTF-8') ?>
+        </p>
     </section>
 
 
