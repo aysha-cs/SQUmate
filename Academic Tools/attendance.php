@@ -115,7 +115,19 @@ public static function  searchAttendance($conn){
            
       return "course not found.";
 }
+public static function  updateCourse($conn){
+    // read from post
+    $course= (string) trim($_POST['upcourseName']??'');
+     $total= (int)($_POST['uptotalClasses']);
+     $attended = (int)($_POST['upattendedClasses']);
 
+   if ($course !==''){
+      $courseSafe = mysqli_real_escape_string($conn, $course);
+   
+           $sql = " UPDATE attendance SET course = '$courseSafe' , total = $total , attended ='$attended'where course = '$courseSafe'";
+           mysqli_query($conn, $sql);}
+        
+}
 
   
 }//done class stuff
@@ -125,6 +137,7 @@ public static function  searchAttendance($conn){
 if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     if (isset($_POST['addCourse'])) { Attendance::addAttendance($conn);} 
     elseif (isset($_POST['deleteCourse'])) { Attendance::deleteAttendance($conn); }
+    elseif (isset($_POST['updateCourse'])) { Attendance::updateCourse($conn); }
 }
 
 ?>

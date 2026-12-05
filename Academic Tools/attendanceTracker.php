@@ -182,7 +182,30 @@ ________________________________________________________________________________
 <!-- // should add a name for the button so after clik we can decide witch method -->
             <button type = "submit" class = "btn btn-primary" method="post" name='addCourse' >Add Course</button>
         </form>
-    
+        <h3 class = "mt-4">Update Course</h3>
+    <form id = "updateattendanceForm" 
+        action="attendanceTracker.php" method="post">
+
+            <input 
+            name="upcourseName"
+                type="text" id="upcourseName"
+               class="form-control mb-2"
+               placeholder="Course Name" required="required" />
+
+            <input
+            name="uptotalClasses" 
+                type="number" id="uptotalClasses"
+                class="form-control mb-2"
+                placeholder="Total Classes" min="1" required="required" />
+
+            <input 
+            name="upattendedClasses"
+                type="number" id="upattendedClasses"
+               class="form-control mb-2"
+               placeholder="Attended Classes" min="0" required="required" />
+<!-- // should add a name for the button so after clik we can decide witch method -->
+            <button type = "submit" class = "btn btn-primary" method="post" name='updateCourse' >Add Course</button>
+        </form>
          <h3 class = "mt-4">Delete Course</h3>
 
 <!-- removed onsubmit = "addAttendance(event) -->
