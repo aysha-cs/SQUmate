@@ -15,7 +15,7 @@ CREATE TABLE attendance(
 
 -- create table for courses in gpaCalculator.js
 CREATE TABLE courses(
-    id INT PRIMARY KEY,
+    id INT PRIMARY KEY AUTO_INCREMENT,
     name VARCHAR(100) NOT NULL,
     credits INT NOT NULL,
     grade CHAR(2) NOT NULL,
