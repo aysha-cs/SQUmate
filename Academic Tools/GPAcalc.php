@@ -211,6 +211,40 @@ ________________________________________________________________________________
             <button type = "submit" class = "btn btn-danger"  name='deleteCourse' >delete Course</button>
 
         </form>
+<h3 class = "mt-4">update Course</h3>
+         <form id = "updategpaForm" 
+        action="GPAcalc.php" method="post">
+
+            <input 
+            name="upcourseName"
+                type="text" id="delcourseName"
+               class="form-control mb-2"
+               placeholder="course Name" required="required" />
+        
+
+            <input
+            name="upcreditHours";
+                type="number" id="creditHours"
+                class="form-control mb-2"
+                placeholder="Credit Hours" min="1" required="required" />
+            
+            <select name ="upcourseGrade" id="courseGrade" class="form-select mb-2" required="required">
+                <option value="">Select Grade</option>
+                <option value="A">A</option>
+                <option value="A-">A-</option>
+                <option value="B+">B+</option>
+                <option value="B">B</option>
+                <option value="B-">B-</option>
+                <option value="C+">C+</option>
+                <option value="C">C</option>
+                <option value="C-">C-</option>
+                <option value="D+">D+</option>
+                <option value="D">D</option>
+                <option value="F">F</option>
+            </select>
+
+            <button name="upCourse" type = "submit" class = "btn btn-primary">update Course</button>
+        </form>
 
         <h3 class = "mt-4">Search Course</h3>
 <form id = "searchCourseForm" 

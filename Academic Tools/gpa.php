@@ -151,7 +151,19 @@ public static function  deleteCourse($conn){
            mysqli_query($conn, $sql);}
         
 }
-  
+public static function  updateCourse($conn){
+    // read from post
+    $courseName= (String)trim(($_POST['upcourseName'])??'');
+    $credits= (int)($_POST['upcreditHours']??0);
+    $grade = (string)($_POST['upcourseGrade']);
+
+   if ($courseName !==''){
+      $courseSafe = mysqli_real_escape_string($conn, $courseName);
+   
+           $sql = " UPDATE courses SET name = '$courseSafe' , credits = $credits , grade ='$grade'where name = '$courseSafe'";
+           mysqli_query($conn, $sql);}
+        
+}
 }//done class stuff
 
 
@@ -160,6 +172,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     if (isset($_POST['addCourse'])) { Course::addCourse($conn);} 
     elseif (isset($_POST['searchCourse'])) { Course::searchCourse($conn); }
     elseif (isset($_POST['deleteCourse'])) { Course::deleteCourse($conn); }
+    elseif (isset($_POST['upCourse'])) { Course::updateCourse($conn); }
     }
 
 
