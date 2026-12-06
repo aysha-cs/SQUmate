@@ -55,6 +55,30 @@ CREATE TABLE contact_messages(
     permission VARCHAR(10),
 );
 
+-- create table for contact questionnaire feedback
+CREATE TABLE feedback(
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    fullName VARCHAR(100) NOT NULL,
+    studentEmail VARCHAR(100) NOT NULL,
+    studentId CHAR(6) NOT NULL,
+    rating VARCHAR(50) NOT NULL,
+    tools VARCHAR(255) NOT NULL,
+    comments TEXT NOT NULL
+);
+
+-- create table for event registration
+CREATE TABLE event_registrations(
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    student_name VARCHAR(100) NOT NULL,
+    student_email VARCHAR(100) NOT NULL,
+    student_id CHAR(6) NOT NULL,
+    college VARCHAR(100) NOT NULL,
+    club_name VARCHAR(100) NOT NULL,
+    event_type VARCHAR(50) NOT NULL,
+    interests VARCHAR(255) NOT NULL,
+    notes VARCHAR(300)
+);
+
 
 -- --------------------- inserting records ---------------------
 
@@ -88,3 +112,5 @@ SELECT * FROM attendance;
 SELECT * FROM courses;
 SELECT * FROM grades;
 SELECT id, email FROM users;
+SELECT * FROM feedback;
+SELECT * FROM event_registrations;

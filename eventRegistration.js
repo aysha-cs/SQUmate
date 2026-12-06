@@ -17,7 +17,6 @@ function clearEventErrors(){
 
 //Validate the registration form
 function validateEventForm(event){
-    event.preventDefault();
     clearEventErrors();
     document.getElementById("eventResult").textContent = "";
     var valid = true;
@@ -67,7 +66,7 @@ function validateEventForm(event){
     }
 
     //check selected interests
-    if (!document.querySelector('#eventForm input[name="interests"]:checked')){
+    if (!document.querySelector('#eventForm input[name="interests[]"]:checked')){
         document.getElementById("interestsError").textContent = "Please select at least one interest."
         valid = false;
     }
@@ -84,11 +83,7 @@ function validateEventForm(event){
         valid = false;
     }
 
-    if(valid){
-        document.getElementById("eventResult").className = "mt-3 text-success fw-semibold";
-        document.getElementById("eventResult").textContent = "Registration submitted seccessfully!";
-        document.getElementById("eventForm").reset();
-    }
+    // allow form sybmission only if all validations are successful
     return valid;
 }
 

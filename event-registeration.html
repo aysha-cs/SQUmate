@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
     <title>SQUmate</title>
-    <!-- _____________ -->
+
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
@@ -10,312 +10,528 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-     <!-- ____________________our css_______________________ -->
-     <link rel="stylesheet"  href="css/bootstrap.min.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/fontawesome.min.css">  
-   
-    
+
+    <!-- Our CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/fontawesome.min.css" />
+
 </head>
 
 <body class="m-0">
-    <!-- nav bar -->
-<nav class="navbar navbar-expand-lg  ">
-  <div class="container-fluid px-4">
-    <a class="navbar-brand d-flex align-items-center fw-bold text-white fs-4" 
-    href="index.html">
-        <img class="img-fluid" width="200" height="200"  
-        src="images/logo.png"alt="SQUmate logo"/>
-    </a>
 
-    <button class="navbar-toggler bg-white" type="button"
-     data-bs-toggle="collapse"
-      data-bs-target="#navbarNav"
-      aria-controls="navbarNav"
-       aria-expanded="false"
-        aria-label="Toggle navigation"
-         >
-      <span class="navbar-toggler-icon"></span>
+<!-- nav bar -->
+<nav class="navbar navbar-expand-lg">
+    <div class="container-fluid px-4">
 
-    </button>
-     
+        <a class="navbar-brand d-flex align-items-center fw-bold text-white fs-4"
+           href="index.html">
 
+            <img class="img-fluid" width="200" height="200"
+                 src="images/logo.png" alt="SQUmate logo"/>
+        </a>
 
-    <div class="collapse navbar-collapse justify-content-end " id="navbarNav">
-        <div class="navbar-nav">
+        <button class="navbar-toggler bg-white" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
 
-        
-        <ul class="navbar-nav">
-        <li class="nav-item px-1 mx-1  ">
-          <a href="index.html"   class="text-decoration-none text-white small">Home</a>
-        </li>
-        <li class="nav-item px-1 mx-1  ">
-          <a href="about.html"  class="text-decoration-none text-white small ">About us</a>
-        </li>
-        <li class="nav-item px-1 mx-1  ">
-          <a href="contact.html" class="text-decoration-none text-white small">Contact</a>
-        </li>
+            <span class="navbar-toggler-icon"></span>
 
-        <!-- ____________the acadimic tools _________ -->
-       <li class="nav-item px-1 mx-1  ">
-        <div class="dropdown" >
-            <button type="button" class="btn dropdown-toggle text-white small"   
-                    data-bs-toggle="dropdown">
-                    Academic Tools
-            </button>
+        </button>
 
-            <ul class="dropdown-menu bg-dark ">
-                <li class="dropdown-item"><a href="Academic Tools/GPAcalc.html"class="text-decoration-none text-white">GPA Calculator</a></li>
-                <li class="dropdown-item"><a href="Academic Tools/semesterPlanner.html"class="text-decoration-none text-white">Semester Planner</a></li>
-                <li class="dropdown-item"><a href="Academic Tools/taskList.html"class="text-decoration-none text-white">Task List</a></li>
-                <li class="dropdown-item"><a href="Academic Tools/attendanceTracker.html" class="text-decoration-none text-white">Attendance Tracker</a></li>
-                <li class="dropdown-item"><a href="Academic Tools/gradesTracker.html"class="text-decoration-none text-white">Grades Tracker</a></li>
-                <li class="dropdown-item"><a href="Academic Tools/calculate.html"class="text-decoration-none text-white">Study Time Calculator</a></li>
-            </ul>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+
+            <div class="navbar-nav">
+
+                <ul class="navbar-nav">
+
+                    <li class="nav-item px-1 mx-1">
+                        <a href="index.html" class="text-decoration-none text-white small">Home</a>
+                    </li>
+
+                    <li class="nav-item px-1 mx-1">
+                        <a href="about.html" class="text-decoration-none text-white small">About us</a>
+                    </li>
+
+                    <li class="nav-item px-1 mx-1">
+                        <a href="contact.html" class="text-decoration-none text-white small">Contact</a>
+                    </li>
+
+                    <!-- Academic Tools -->
+                    <li class="nav-item px-1 mx-1">
+
+                        <div class="dropdown">
+
+                            <button type="button"
+                                    class="btn dropdown-toggle text-white small"
+                                    data-bs-toggle="dropdown">
+                                Academic Tools
+                            </button>
+
+                            <ul class="dropdown-menu bg-dark">
+
+                                <li class="dropdown-item">
+                                    <a href="Academic Tools/GPAcalc.html" class="text-decoration-none text-white">GPA Calculator</a>
+                                </li>
+
+                                <li class="dropdown-item">
+                                    <a href="Academic Tools/semesterPlanner.html" class="text-decoration-none text-white">Semester Planner</a>
+                                </li>
+
+                                <li class="dropdown-item">
+                                    <a href="Academic Tools/taskList.html" class="text-decoration-none text-white">Task List</a>
+                                </li>
+
+                                <li class="dropdown-item">
+                                    <a href="Academic Tools/attendanceTracker.html" class="text-decoration-none text-white">Attendance Tracker</a>
+                                </li>
+
+                                <li class="dropdown-item">
+                                    <a href="Academic Tools/gradesTracker.html" class="text-decoration-none text-white">Grades Tracker</a>
+                                </li>
+
+                                <li class="dropdown-item">
+                                    <a href="Academic Tools/calculate.html" class="text-decoration-none text-white">Study Time Calculator</a>
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                    </li>
+
+                    <!-- Campus Resources -->
+                    <li class="nav-item px-1 mx-1">
+
+                        <div class="dropdown">
+
+                            <button type="button"
+                                    class="btn dropdown-toggle text-white small"
+                                    data-bs-toggle="dropdown">
+                                Campus resources
+                            </button>
+
+                            <ul class="dropdown-menu bg-dark">
+
+                                <li class="dropdown-item">
+                                    <a href="Campus Resources/campusResources.html" class="text-decoration-none text-white">Campus Resources</a>
+                                </li>
+
+                                <li class="dropdown-item">
+                                    <a href="Campus Resources/simpleCampusMap.html" class="text-decoration-none text-white">Simple Campus Map</a>
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                    </li>
+
+                    <li class="nav-item px-1 mx-1">
+                        <a href="events.html" class="text-decoration-none text-white small">Events &amp; Clubs</a>
+                    </li>
+
+                    <li class="nav-item px-1 mx-1">
+                        <a href="questionnaire.html" class="text-decoration-none text-white small">Questionnaire</a>
+                    </li>
+
+                    <li class="nav-item px-1 mx-1">
+                        <a href="funpage.html" class="text-decoration-none text-white small">Fun</a>
+                    </li>
+
+                </ul>
+
+            </div>
 
         </div>
 
-    </li>
-
-    <!-- ____________the campus resources _________ -->
-
-   <li class="nav-item px-1 mx-1  "></li>
-
-        <div class="dropdown" >
-            <button type="button" class="btn dropdown-toggle text-white small"   
-            data-bs-toggle="dropdown">
-            Campus resources
-            </button>
-
-            <ul class="dropdown-menu bg-dark">
-                <li class="dropdown-item  "><a href="Campus Resources/campusResources.html" class="text-decoration-none text-white " >Campus Resources </a></li>
-                <li class="dropdown-item  "><a href="Campus Resources/simpleCampusMap.html" class="text-decoration-none text-white ">Simple Campus Map</a></li>
-                
-            </ul>
-
-        </div>
-
-    </li>
-    
-
-   <li class="nav-item px-1 mx-1">
-    <a href="events.html" class="text-decoration-none text-white small ">Events & Clubs</a></li>
-
-    <li class="nav-item px-1 mx-1  ">
-          <a href="questionnaire.html"   class="text-decoration-none text-white small">Questionnaire</a>
-        </li>
-    
-    <li class="nav-item px-1 mx-1  ">
-          <a href="funpage.html"   class="text-decoration-none text-white small">Fun</a>
-        </li>
-      </ul>
-
-        </div>
-      
     </div>
-  </div>
+
 </nav>
-<!-- ____________________________________________________________________________________
------------------------------------------  CONTENT----------------------------------------
-____________________________________________________________________________________________ -->
-<div class="container-fluid  p-5  my-bg text-white"  >
-    <h1 class="text-center fs-1">Event Registration </h1>
-   
+
+<!-- __________________ CONTENT __________________ -->
+
+<div class="container-fluid p-5 my-bg text-white">
+
+    <h1 class="text-center fs-1">Event Registration</h1>
+
 </div>
 
+<main class="my-bg3 w-100 p-5">
 
-    <main class="my-bg3 w-100 p-5 ">
-        <div >
-            <h2 class="px-2">Join the Campus Community</h2>
-            <p class="px-2">
-                Complete the form below to register for a student
-                event or activity.
+    <div>
 
-            </p>
+        <h2 class="px-2">Join the Campus Community</h2>
+
+        <p class="px-2">
+            Complete the form below to register for a student
+            event or activity.
+        </p>
+
+    </div>
+
+    <!-- Step 3 modification:
+         Send the form data to PHP after JavaScript validation -->
+
+    <form id="eventForm"
+          action="event-registration.php"
+          method="post"
+          class="container p-5 my-0 bg-white border rounded-2"
+          onsubmit="return validateEventForm(event)"
+          novalidate="novalidate">
+
+        <fieldset class="">
+
+            <legend class="border rounded-2 p-2 m-0">
+                Student Information
+            </legend>
+
+            <div class="row g-4">
+
+                <!-- Full Name -->
+                <div class="col-12 col-md-6">
+
+                    <div class="border rounded-2 p-3 m-0">
+
+                        <label for="student_name" class="form-label">
+                            Full Name
+                        </label>
+
+                        <input type="text"
+                               id="student_name"
+                               class="form-control"
+                               name="student_name"
+                               required="required" />
+
+                        <div class="invalid-feedback" id="student_nameError"></div>
+
+                    </div>
+
+                </div>
+
+                <!-- University Email -->
+                <div class="col-12 col-md-6">
+
+                    <div class="border rounded-2 p-3 m-0">
+
+                        <label for="student_email" class="form-label">
+                            University Email
+                        </label>
+
+                        <input type="email"
+                               id="student_email"
+                               class="form-control"
+                               name="student_email"
+                               required="required" />
+
+                        <div class="invalid-feedback" id="student_emailError"></div>
+
+                    </div>
+
+                </div>
+
+                <!-- Student ID -->
+                <div class="col-12 col-md-6">
+
+                    <div class="border rounded-2 p-3 m-0">
+
+                        <label for="student_id" class="form-label">
+                            Student ID
+                        </label>
+
+                        <input type="text"
+                               id="student_id"
+                               class="form-control"
+                               name="student_id"
+                               required="required" />
+
+                        <div class="invalid-feedback" id="student_idError"></div>
+
+                    </div>
+
+                </div>
+
+                <!-- College -->
+                <div class="col-12 col-md-6">
+
+                    <div class="border rounded-2 p-3 m-0">
+
+                        <label for="college" class="form-label">
+                            College
+                        </label>
+
+                        <select id="college"
+                                name="college"
+                                class="form-select"
+                                required="required">
+
+                            <option value="">Select your college</option>
+
+                            <option value="Agricultural and Marine Sciences">
+                                College of Agricultural and Marine Sciences
+                            </option>
+
+                            <option value="Arts and Social Sciences">
+                                College of Arts and Social Sciences
+                            </option>
+
+                            <option value="Economics and Political Science">
+                                College of Economics and Political Science
+                            </option>
+
+                            <option value="Education">
+                                College of Education
+                            </option>
+
+                            <option value="Engineering">
+                                College of Engineering
+                            </option>
+
+                            <option value="Law">
+                                College of Law
+                            </option>
+
+                            <option value="Medicine and Health Sciences">
+                                College of Medicine and Health Sciences
+                            </option>
+
+                            <option value="Nursing">
+                                College of Nursing
+                            </option>
+
+                            <option value="Science">
+                                College of Science
+                            </option>
+
+                        </select>
+
+                        <div class="invalid-feedback" id="collegeError"></div>
+
+                    </div>
+
+                </div>
+
+                <!-- Club Name -->
+                <div class="col-12 col-md-6">
+
+                    <div class="border rounded-2 p-3 m-0">
+
+                        <label for="club_name" class="form-label">
+                            Club Name
+                        </label>
+
+                        <input type="text"
+                               id="club_name"
+                               class="form-control"
+                               name="club_name"
+                               placeholder="Enter the club name"
+                               required="required" />
+
+                        <div class="invalid-feedback" id="club_nameError"></div>
+
+                    </div>
+
+                </div>
+
+                <!-- Event Type -->
+                <div class="col-12 col-md-6">
+
+                    <div class="border rounded-2 p-3 m-0">
+
+                        <label for="event_type" class="form-label">
+                            Event Type
+                        </label>
+
+                        <select id="event_type"
+                                name="event_type"
+                                class="form-select"
+                                required="required">
+
+                            <option value="">Select event type</option>
+
+                            <option value="workshop">Workshop</option>
+
+                            <option value="volunteer">Volunteer Activity</option>
+
+                            <option value="student_activity">Student Activity</option>
+
+                            <option value="club">Club Event</option>
+
+                            <option value="other">Other</option>
+
+                        </select>
+
+                        <div class="invalid-feedback" id="event_typeError"></div>
+
+                    </div>
+
+                </div>
+
+                <!-- Areas of Interest -->
+                <div class="col-12 col-md-12">
+
+                    <div class="border rounded-2 p-3 m-0">
+
+                        <span class="form-label d-block">
+                            Areas of Interest
+                        </span>
+
+                        <!-- Step 3 modification:
+                             Use interests[] to send multiple selected
+                             interests as an array to PHP -->
+
+                        <div class="d-flex flex-wrap gap-3">
+
+                            <div class="form-check">
+
+                                <label class="form-check-label">
+
+                                    <input type="checkbox"
+                                           name="interests[]"
+                                           class="form-check-input"
+                                           value="technology" />
+
+                                    Technology
+
+                                </label>
+
+                            </div>
+
+                            <div class="form-check">
+
+                                <label class="form-check-label">
+
+                                    <input type="checkbox"
+                                           name="interests[]"
+                                           class="form-check-input"
+                                           value="volunteering" />
+
+                                    Volunteering
+
+                                </label>
+
+                            </div>
+
+                            <div class="form-check">
+
+                                <label class="form-check-label">
+
+                                    <input type="checkbox"
+                                           name="interests[]"
+                                           class="form-check-input"
+                                           value="arts" />
+
+                                    Arts &amp; Design
+
+                                </label>
+
+                            </div>
+
+                            <div class="form-check">
+
+                                <label class="form-check-label">
+
+                                    <input type="checkbox"
+                                           name="interests[]"
+                                           class="form-check-input"
+                                           value="sports" />
+
+                                    Sports
+
+                                </label>
+
+                            </div>
+
+                            <div class="form-check">
+
+                                <label class="form-check-label">
+
+                                    <input type="checkbox"
+                                           name="interests[]"
+                                           class="form-check-input"
+                                           value="other" />
+
+                                    Other
+
+                                </label>
+
+                            </div>
+
+                        </div>
+
+                        <p class="text-danger small" id="interestsError"></p>
+
+                    </div>
+
+                </div>
+
+                <!-- Additional Information -->
+                <div class="col-12 col-md-12">
+
+                    <div class="border rounded-2 p-3">
+
+                        <label for="notes" class="form-label">
+                            Additional Information
+                        </label>
+
+                        <textarea id="notes"
+                                  name="notes"
+                                  class="form-control"
+                                  placeholder="Write any additional details here"></textarea>
+
+                        <div class="invalid-feedback" id="notesError"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </fieldset>
+
+        <!-- Submit and Reset buttons -->
+        <div class="container py-3 my-3">
+
+            <button type="submit" class="btn btn-lg btn-dark text-white">
+                Submit Registration
+            </button>
+
+            <p id="eventResult" class="mt-3"></p>
+
+            <button type="reset" class="btn btn-lg btn-secondary">
+                Clear Form
+            </button>
+
         </div>
 
-        <form id="eventForm" action="https://httpbin.org/get" method="get" class="container p-5 my-0 bg-white  border rounded-2"
-            onsubmit="return validateEventForm(event)" novalidate="novalidate">
-            <fieldset class="">
-                <legend class="border rounded-2 p-2 m-0">Student Information</legend>
+    </form>
 
-                <div class="row g-4 ">
+    <p class="small text-center p-3">
 
-                    <div class=" col-12 col-md-6">
-                        <div class=" border rounded-2  p-3 m-0">
-                            <label for="student_name" class="form-label ">Full Name</label>
-                            <input type="text" id="student_name" class="form-control"
-                                name="student_name" required="required" />
-                            <div class="invalid-feedback" id="student_nameError"></div>
-                        </div>
-                    </div>
+        <a href="events.html" class="text-decoration-underline text-center text-dark">
+            Back to Events &amp; Clubs
+        </a>
 
-                    <div class="col-12 col-md-6">
-                        <div class=" border rounded-2  p-3 m-0 ">
-                            <label for="student_email" class="form-label ">University Email</label>
-                            <input type="email" id="student_email" class="form-control"
-                                name="student_email" required="required" />
-                            <div class="invalid-feedback" id="student_emailError"></div>
-                        </div>
-                    </div>
-                    
-                    <div class="col-12 col-md-6">
-                        <div class=" border rounded-2  p-3 m-0 ">
-                            <label for="student_id" class="form-label ">Student ID</label>
-                            <input type="text" id="student_id" class="form-control"
-                                name="student_id" required="required" />
-                            <div class="invalid-feedback" id="student_idError"></div>
-                        </div>
-                    </div>
+    </p>
 
-                    <div class="col-12 col-md-6">
-                        <div class=" border rounded-2  p-3 m-0 ">
-                            <label for="college" class="form-label ">College</label>
-                            <select id="college" name="college" class="form-select"
-                                    required="required">
-                                <option value="">Select your college</option>
-                                <option value="Agricultural and Marine Sciences">
-                                    College of Agricultural and Marine Sciences
-                                </option>
-                                <option value="Arts and Social Sciences">
-                                    College of Arts and Social Sciences
-                                </option>
-                                <option value="Economics and Political Science">
-                                    College of Economics and Political Science
-                                </option>
-                                <option value="Education">
-                                    College of Education
-                                </option>
-                                <option value="Engineering">
-                                    College of Engineering
-                                </option>
-                                <option value="Law">
-                                    College of Law
-                                </option>
-                                <option value="Medicine and Health Sciences">
-                                    College of Medicine and Health Sciences
-                                </option>
-                                <option value="Nursing">
-                                    College of Nursing
-                                </option>
-                                <option value="Science">
-                                    College of Science
-                                </option>
-                            </select>
-                            <div class="invalid-feedback" id="collegeError"></div>
-                        </div>
-                    </div>
+</main>
 
+<!-- Footer -->
+<footer class="p-4 m-0 fw-bold text-center small">
 
-                    <div class="col-12 col-md-6">
-                        <div class=" border rounded-2  p-3 m-0 ">
-                            <label for="club_name" class="form-label ">Club Name</label>
-                            <input type="text" id="club_name" class="form-control"
-                                name="club_name"
-                                placeholder="Enter the club name"
-                                required="required" />
-                            <div class="invalid-feedback" id="club_nameError"></div>
-                        </div>
-                    </div>
+    <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=squmate.admin@gmail.com"
+       class="text-decoration-none text-white">
 
-                    <div class="col-12 col-md-6">
-                        <div class=" border rounded-2  p-3 m-0 ">
-                            <label for="event_type" class="form-label ">Event Type</label>
-                            <select id="event_type" name="event_type" class="form-select"
-                                    required="required">
-                                <option value="">Select event type</option>
-                                <option value="workshop">Workshop</option>
-                                <option value="volunteer">Volunteer Activity</option>
-                                <option value="student_activity">Student Activity</option>
-                                <option value="club">Club Event</option>
-                                <option value="other">Other</option>
-                            </select>
-                            <div class="invalid-feedback" id="event_typeError"></div>
-                        </div>
-                    </div>
+        Send us an email: [ squmate.admin@gmail.com ]
 
-                    <div class="col-12 col-md-12">
-                        <div class=" border rounded-2  p-3 m-0 ">
-                            <span class="form-label d-block">
-                                Areas of Interest
-                            </span>
-                        <div class="d-flex flex-wrap grap-3">
-                            <div class="form-check  ">
-                                <label class="form-check-label">
-                                    <input type="checkbox" name="interests" class="form-check-input  "
-                                        value="technology" />
-                                    Technology
-                                </label>
-                            </div>
+    </a>
 
-                            <div class="form-check  ">
-                                <label class="form-check-label">
-                                    <input type="checkbox" name="interests" class="form-check-input"
-                                        value="volunteering" />
-                                    Volunteering
-                                </label>
-                            </div>
-
-                            <div class="form-check  ">
-                                <label class="form-check-label">
-                                    <input type="checkbox" name="interests" class="form-check-input"
-                                        value="arts" />
-                                    Arts &amp; Design
-                                </label>
-                            </div>
-
-                            <div class="form-check  ">
-                                <label class="form-check-label ">
-                                    <input type="checkbox" name="interests" class="form-check-input"
-                                        value="sports" />
-                                    Sports
-                                </label>
-                            </div>
-
-                            <div class="form-check  ">
-                                <label class="form-check-label">
-                                    <input type="checkbox" name="interests" class="form-check-input"
-                                        value="other" />
-                                    Other
-                                </label>
-                            
-                            </div>
-                           
-                        </div>
-                        <p class="text-danger small" id="interestsError"></p>
-                    </div>
-
-                    <div class="col-12 col-md-12">
-                        <div class=" border rounded-2  p-3 ">
-                                <label for="notes" class="form-label ">Additional Information</label>
-                                <textarea id="notes" name="notes"
-                                        class="form-control"
-                                        placeholder="Write any additional details here"></textarea>
-                                <div class="invalid-feedback" id="notesError"></div>
-                        </div>
-                    </div>
-
-                </div>
-                </div>
-            </fieldset>
-
-            <div class="container py-3 my-3">
-                <button type="submit" class="btn btn-lg btn-dark text-white">Submit Registration</button>
-                <p id="eventResult" class="mt-3"></p>
-                <button type="reset" class="btn btn-lg btn-secondary">Clear Form</button>
-            </div>
-        </form>
-
-        <p class="small text-center p-3 ">
-            <a href="events.html" class="text-decoration-underline text-center text-dark">Back to Events &amp; Clubs</a>
-        </p>
-    </main>
-
- <footer class=" p-4 m-0 fw-bold  text-center small">
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=squmate.admin@gmail.com" class=" text-decoration-none text-white">
-    Send us an email: [ squmate.admin@gmail.com ]</a>
 </footer>
 
+<!-- JavaScript validation -->
 <script src="eventRegistration.js"></script>
-</body>
 
+</body>
 </html>
