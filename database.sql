@@ -25,7 +25,7 @@ CREATE TABLE courses(
 
 -- create table for grades in gradeTracjer.js
 CREATE TABLE grades(
-    id INT PRIMARY KEY,
+    id INT PRIMARY KEY AUTO_INCREMENT,
     assessment VARCHAR(100) NOT NULL,
     mark DECIMAL (5,2) NOT NULL,
     totalMarks DECIMAL (5,2) NOT NULL,
