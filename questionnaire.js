@@ -1,4 +1,4 @@
-// This page validates student feedback before accepting it in the browser.
+// This page validates student feedback before accepting it to the PHP script for processing and storage.
 // It does not send information to a server or permanently store personal data.
 var feedbackForm = document.getElementById("feedbackForm");
 
@@ -69,14 +69,11 @@ function validateFeedbackForm(){
     return valid;
 }
 
-// Handle form submition
+// prevent form submission only if the entered data is invalid
 feedbackForm.addEventListener("submit", function(event){
     event.preventDefault();
 
     if (validateFeedbackForm()){
-        document.getElementById("feedbackResult").className = "mt-3 text-success fw-semibold";
-        document.getElementById("feedbackResult").textContent = "Thank you for your feedback";
-
-        feedbackForm.reset();
+       event.preventDefault();
     }
 });
