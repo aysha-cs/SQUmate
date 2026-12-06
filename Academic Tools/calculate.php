@@ -1,3 +1,49 @@
+<?php 
+$resultMsg ="";
+$result ="alert alert-info mt-4 d-none"; //put display none now
+
+if ($_SERVER['REQUEST_METHOD']=='POST' && isset($_POST['CalculateStudyTime'])){
+$courses =(int)($_POST['courses']??0);
+$hours =(float)($_POST['hours']??0);
+$assignments =(int)($_POST['assignments']??0);
+$days =(int)($_POST['days']??0);
+$hasexams =isset($_POST['examWeek']); //checkboxx
+
+// Study Time Calculator 
+// Formula: base hours = courses * hours per course.
+// Each assignment adds 1.5 hours; an exam week adds 25% to base hours.
+// Daily estimate = total weekly hours / available study days.
+
+    
+if ($courses < 1 || $courses > 10 || $hours < 0.5 || $hours > 30 || $assignments < 0 || $assignments > 30 || $days < 1 || $days > 7){
+        $result = "alert alert-danger mt-4"; //show
+        $resultMsg = "Please enter valid informations";
+       // return;
+    }
+else {
+    $base = $courses * $hours;
+    $assignmentHours = $assignments * 1.5;
+     // Exam week condition: extra revision time when the box is checked.
+    // extraexams id base *.25 if has exams otherwise 0
+    $examExtra = $hasexams ? ($base * 0.25) :  0; }
+    $weekly = $base + $assignmentHours + $examExtra;
+    $daily = $weekly / $days;
+    $freeDays = 7 - $days;
+// Condition-based message helps the student adjust their schedule.
+    $advice = ($daily > 6 )? "Busy schedule: consider spreading study across more days." : "Your plan looks manageable.";
+    $result = "alert alert-info mt-4";
+    $resultMsg = "Weekly study: " . number_format($weekly,1) .
+     " hours. Daily study: " .  number_format($daily,1) .
+     " hours across " . $days . " days (" . $freeDays . " free days). " . $advice;
+    
+    }//end big if
+
+
+   
+    
+
+?>
+
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
@@ -129,27 +175,29 @@ ________________________________________________________________________________
             <div class="card-body p-4">
                 <h2>Plan Your Study Time</h2>
                 <p class="text-secondary">Estimate how much time you need for your courses this week.</p>
-                <form id="studyForm">
+                <form name="studyForm" action="calculate.php" method="post" id="studyForm">
                     <label class="form-label" for="courses">Number of courses</label>
-                    <input type="number" class="form-control mb-3" id="courses" min="1" max="10" required/>
+                    <input name="courses"type="number" class="form-control mb-3" id="courses" min="1" max="10" required/>
                     <label class="form-label" for="hours">Study hours per course per week</label>
-                    <input type="number" class="form-control mb-3" id="hours" min="0.5" max="30" step="0.5" required/>
+                    <input name="hours" type="number" class="form-control mb-3" id="hours" min="0.5" max="30" step="0.5" required/>
                     <label class="form-label" for="assignments">Number of assignments this week</label>
-                    <input type="number" class="form-control mb-3" id="assignments" min="0" max="30" required/>
+                    <input name="assignments" type="number" class="form-control mb-3" id="assignments" min="0" max="30" required/>
                     <label class="form-label" for="days">Available study days per week</label>
-                    <input type="number" class="form-control mb-3" id="days" min="1" max="7" required/>
+                    <input name="days" type="number" class="form-control mb-3" id="days" min="1" max="7" required/>
                     
                     <div class="form-check mb-3">
-                        <input type="checkbox" class="form-check-input" id="examWeek"/>
+                        <input name="examWeek" type="checkbox" class="form-check-input" id="examWeek"/>
                         <label class="form-check-label" for="examWeek">I have exams this week</label>
                     </div>
                     
-                    <button type="submit" class="btn btn-primary">Calculate Study Time</button>
+                    <button name="CalculateStudyTime" type="submit" class="btn btn-primary">Calculate Study Time</button>
                 </form>
-                
-                <div id="studyResult" class="alert alert-info mt-4 d-none" role="status"></div>
-            </div
-            ></div>
+                <!-- class="<?php echo $result ?>"  so they box changes -->
+                <div name="studyResult" id="studyResult" class="<?php echo $result ?>" role="status">
+                    <?php echo htmlspecialchars($resultMsg , ENT_QUOTES|ENT_XML1 , 'UTF-8') ?>
+                </div>
+</div>
+            </div>
         </main>
 
 
@@ -159,7 +207,7 @@ ________________________________________________________________________________
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=squmate.admin@gmail.com" class=" text-decoration-none text-white">
     Send us an email: [ squmate.admin@gmail.com ]</a>
 </footer>
- <script src="calculate.js"></script>
+ <!-- <script src="calculate.js"></script> -->
 </body>
 
 
