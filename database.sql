@@ -35,6 +35,26 @@ CREATE TABLE grades(
     CHECK (weight > 0 AND weight <= 100)
 );
 
+-- create table for login in index.html
+CREATE TABLE users(
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL UNIQUE,
+    password VARCHAR(100) NOT NULL
+);
+
+-- create table for contact messages in index.html
+CREATE TABLE contact_messages(
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    student_name VARCHAR(100) NOT NULL,
+    student_email VARCHAR(100) NOT NULL,
+    contact_topic VARCHAR(50) NOT NULL,
+    reply_mathod VARCHAR(20),
+    message TEXT NOT NULL,
+    attachment VARCHAR(255),
+    permission VARCHAR(10),
+);
+
 
 -- --------------------- inserting records ---------------------
 
@@ -59,8 +79,12 @@ INSERT INTO grades (id, assessment, mark, totalMarks, weight) VALUES (3, 'Projec
 INSERT INTO grades (id, assessment, mark, totalMarks, weight) VALUES (4, 'Midterm', 25, 30, 25);
 INSERT INTO grades (id, assessment, mark, totalMarks, weight) VALUES (5, 'Final', 35, 40, 40);
 
+-- Insert record for logi
+INSERT INTO users (id, name, email, password) VALUES (1, 'Test Student', 'student@student.squ.edu.om', 'Student123');
+
 -- --------------------- display records ---------------------
 
 SELECT * FROM attendance;
 SELECT * FROM courses;
 SELECT * FROM grades;
+SELECT id, email FROM users;
