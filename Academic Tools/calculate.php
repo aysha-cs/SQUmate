@@ -25,8 +25,9 @@ else {
     $assignmentHours = $assignments * 1.5;
      // Exam week condition: extra revision time when the box is checked.
     // extraexams id base *.25 if has exams otherwise 0
-    $examExtra = $hasexams ? ($base * 0.25) :  0; }
-    $weekly = $base + $assignmentHours + $examExtra;
+    $examExtra = $hasexams ? ($base * 0.25) :  0;
+    
+        $weekly = $base + $assignmentHours + $examExtra;
     $daily = $weekly / $days;
     $freeDays = 7 - $days;
 // Condition-based message helps the student adjust their schedule.
@@ -35,6 +36,9 @@ else {
     $resultMsg = "Weekly study: " . number_format($weekly,1) .
      " hours. Daily study: " .  number_format($daily,1) .
      " hours across " . $days . " days (" . $freeDays . " free days). " . $advice;
+     }
+
+
     
     }//end big if
 
