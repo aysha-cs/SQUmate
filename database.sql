@@ -35,6 +35,25 @@ CREATE TABLE grades(
     CHECK (weight > 0 AND weight <= 100)
 );
 
+CREATE TABLE week(
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    number INT NOT NULL,
+    sun VARCHAR(100) NOT NULL,
+    mon VARCHAR(100) NOT NULL,
+    tue VARCHAR(100) NOT NULL,
+    wed VARCHAR(100) NOT NULL,
+    thu VARCHAR(100) NOT NULL,
+    fri VARCHAR(100) NOT NULL,
+    sat VARCHAR(100) NOT NULL
+);
+CREATE TABLE task(
+    id INT PRIMARY KEY AUTO_INCREMENT,
+  
+    name VARCHAR(100) NOT NULL,
+    date VARCHAR(100) NOT NULL,
+    status VARCHAR(100) NOT NULL
+);
+
 
 -- --------------------- inserting records ---------------------
 

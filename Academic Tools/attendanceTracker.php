@@ -204,7 +204,7 @@ ________________________________________________________________________________
                class="form-control mb-2"
                placeholder="Attended Classes" min="0" required="required" />
 <!-- // should add a name for the button so after clik we can decide witch method -->
-            <button type = "submit" class = "btn btn-primary" method="post" name='updateCourse' >Add Course</button>
+            <button type = "submit" class = "btn btn-primary" method="post" name='updateCourse' >update Course</button>
         </form>
          <h3 class = "mt-4">Delete Course</h3>
 
