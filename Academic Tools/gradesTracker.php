@@ -86,12 +86,12 @@ if ($_SERVER['REQUEST_METHOD']=='POST' && isset($_POST['searchGrade'])){
             </button>
 
             <ul class="dropdown-menu bg-dark ">
-                <li class="dropdown-item"><a href="GPAcalc.html"class="text-decoration-none text-white">GPA Calculator</a></li>
-                <li class="dropdown-item"><a href="semesterPlanner.html"class="text-decoration-none text-white">Semester Planner</a></li>
-                <li class="dropdown-item"><a href="taskList.html"class="text-decoration-none text-white">Task List</a></li>
-                <li class="dropdown-item"><a href="attendanceTracker.html" class="text-decoration-none text-white">Attendance Tracker</a></li>
-                <li class="dropdown-item"><a href="gradesTracker.html"class="text-decoration-none text-white">Grades Tracker</a></li>
-                <li class="dropdown-item"><a href="calculate.html"class="text-decoration-none text-white">Study Time Calculator</a></li>
+                <li class="dropdown-item"><a href="GPAcalc.php"class="text-decoration-none text-white">GPA Calculator</a></li>
+                <li class="dropdown-item"><a href="semesterPlanner.php"class="text-decoration-none text-white">Semester Planner</a></li>
+                <li class="dropdown-item"><a href="taskList.php"class="text-decoration-none text-white">Task List</a></li>
+                <li class="dropdown-item"><a href="attendanceTracker.php" class="text-decoration-none text-white">Attendance Tracker</a></li>
+                <li class="dropdown-item"><a href="gradesTracker.php"class="text-decoration-none text-white">Grades Tracker</a></li>
+                <li class="dropdown-item"><a href="calculate.php"class="text-decoration-none text-white">Study Time Calculator</a></li>
             </ul>
 
         </div>
