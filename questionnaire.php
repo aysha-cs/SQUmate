@@ -41,7 +41,7 @@
                     $tools = implode(", ", $_POST["tools"]);
 
                     //check if any field is empty
-                    if ($name == "" || $email == "" || $password == ""){
+                    if ($name == "" || $email == "" || $studentId == "" || $rating == "" || $tools == "" || $comments == ""){
                         echo "<p class='text-danger'>Please fill in all fields.</p>";
                     }
 

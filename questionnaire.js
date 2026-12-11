@@ -71,7 +71,7 @@ function validateFeedbackForm(){
 
 // prevent form submission only if the entered data is invalid
 feedbackForm.addEventListener("submit", function(event){
-    if (validateFeedbackForm()){
+    if (!validateFeedbackForm()){
        event.preventDefault();
     }
 });
