@@ -22,7 +22,7 @@ class Grade{
 
      
 
-    public function __construct(int $id,String $assessment,int $mark , int $totalMarks , int $weight){
+    public function __construct(int $id,String $assessment,float $mark , float $totalMarks , float $weight){
         $this->id=$id; 
         $this->assessment=$assessment; // the class's $name store the parameter of this constructor
         $this->mark=$mark; 
@@ -43,9 +43,9 @@ public static function getGrades($result) { // static? bz we need to call fun di
         $GradesList[]= new Grade(
                               (int)  $row['id'],
                                (string) $row['assessment'],
-                               (int) $row['mark'],
-                               (int) $row['totalMarks'],
-                               (int) $row['weight'],
+                               (float) $row['mark'],
+                               (float) $row['totalMarks'],
+                               (float) $row['weight'],
                                 )  ;
     }
 
@@ -78,9 +78,9 @@ public static function  displayGrades($GradesList){
 public static function  addGrade($conn){
     // read from post
      $assessment= (string) trim($_POST['assessment']??'');
-     $mark= (int)($_POST['mark']??0);
-     $totalMarks= (int)($_POST['totalMarks']??0);
-     $weight= (int)($_POST['weight']??0);
+     $mark= (float)($_POST['mark']??0);
+     $totalMarks= (float)($_POST['totalMarks']??0);
+     $weight= (float)($_POST['weight']??0);
      
    
      if ($mark > $totalMarks){
@@ -89,7 +89,7 @@ public static function  addGrade($conn){
     }
     
 
-   if ($assessment!==''&& $weight>0 && $totalMarks>0  && $mark>=0){
+   if ($assessment!=='' && $totalMarks>0  && $mark>=0 && $mark<=$totalMarks && $weight>0 && $weight<=100){
             // save the risky signs liks "" ''
            $assessmentSafe = mysqli_real_escape_string($conn, $assessment);
           
@@ -114,9 +114,9 @@ public static function  searchGrade($conn){
            if($result && $row = $result-> fetch_assoc()){
           
            $assessment= (string) $row['assessment'];
-           $mark=  (int) $row['mark'];
-           $totalMarks=  (int) $row['totalMarks'];
-           $weight=  (int) $row['weight'];
+           $mark=  (float) $row['mark'];
+           $totalMarks=  (float) $row['totalMarks'];
+           $weight=  (float) $row['weight'];
            
 
            return $assessment. " : " . $mark . " out of " . $totalMarks. " of weight " . $weight ; }
@@ -138,15 +138,15 @@ public static function  deleteGrade($conn){
 public static function  updateGrade($conn){
     // read from post
     $assessment= (String)trim(($_POST['upassessment'])??'');
-    $mark= (int)($_POST['upmark']??0);
-    $totalMarks= (int)($_POST['uptotalMarks']??0);
-    $weight= (int)($_POST['upweight']??0);
+    $mark= (float)($_POST['upmark']??0);
+    $totalMarks= (float)($_POST['uptotalMarks']??0);
+    $weight= (float)($_POST['upweight']??0);
     
 
    if ($assessment !=='' && $totalMarks>0 && $mark>=0 && $mark<=$totalMarks && $weight>=0 ){
       $assessmentSafe = mysqli_real_escape_string($conn, $assessment);
    
-           $sql = " UPDATE grades SET assessment = '$assessmentSafe' ,  $mark, $totalMarks, $weight )where assessment = '$assessmentSafe'";
+           $sql = " UPDATE grades SET mark = $mark, totalMarks = $totalMarks, weight = $weight WHERE assessment = '$assessmentSafe'";
            mysqli_query($conn, $sql);}
         
 }

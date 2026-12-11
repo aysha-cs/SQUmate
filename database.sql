@@ -69,7 +69,7 @@ CREATE TABLE contact_messages(
     student_name VARCHAR(100) NOT NULL,
     student_email VARCHAR(100) NOT NULL,
     contact_topic VARCHAR(50) NOT NULL,
-    reply_mathod VARCHAR(20),
+    reply_method VARCHAR(20),
     message TEXT NOT NULL,
     attachment VARCHAR(255),
     permission VARCHAR(10)

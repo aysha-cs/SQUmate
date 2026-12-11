@@ -11,7 +11,7 @@ if ($_SERVER['REQUEST_METHOD']=='POST' && isset($_POST['searchGrade'])){
     $totalWeight =0;
     $totalEarned=0.0;
     foreach($GradeList as $g) {
-        $totalWeight+=(int) $g->weight;
+        $totalWeight+=(float) $g->weight;
          if($g->totalMarks >0){
      $totalEarned+=(($g->mark/$g->totalMarks)*$g->weight);}
            
@@ -191,7 +191,7 @@ ________________________________________________________________________________
  
             <input name='totalMarks' type = "number" id = "totalMarks" class = "form-control mb-2" placeholder = "Total Marks" min = "0.01" step = "any" required = "required"/>
 
-            <input name='weight' type = "number" id = "weight" class = "form-control mb-2" placeholder = "weight (%)" min = "0" max = "100" step = "any" required = "required"/>
+            <input name='weight' type = "number" id = "weight" class = "form-control mb-2" placeholder = "weight (%)" min = "0.01" max = "100" step = "any" required = "required"/>
  
             <button name='addGrade'  type = "submit" class = "btn btn-primary">Add Grade</button>
         </form>
@@ -207,9 +207,9 @@ ________________________________________________________________________________
  
             <input name='uptotalMarks' type = "number" id = "uptotalMarks" class = "form-control mb-2" placeholder = "Total Marks" min = "0.01" step = "any" required = "required"/>
 
-            <input name='upweight' type = "number" id = "upweight" class = "form-control mb-2" placeholder = "weight (%)" min = "0" max = "100" step = "any" required = "required"/>
+            <input name='upweight' type = "number" id = "upweight" class = "form-control mb-2" placeholder = "weight (%)" min = "0.01" max = "100" step = "any" required = "required"/>
  
-            <button name='upGrade'  type = "submit" class = "btn btn-primary">Add Grade</button>
+            <button name='upGrade'  type = "submit" class = "btn btn-primary">Update Grade</button>
         </form>
 
      <h3 class = "mt-4">Delete Grade</h3>
