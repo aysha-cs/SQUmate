@@ -143,7 +143,7 @@ public static function  updateGrade($conn){
     $weight= (float)($_POST['upweight']??0);
     
 
-   if ($assessment !=='' && $totalMarks>0 && $mark>=0 && $mark<=$totalMarks && $weight>=0 && $weight<= 100 ){
+   if ($assessment !=='' && $totalMarks>0 && $mark>=0 && $mark<=$totalMarks && $weight>0 && $weight<= 100 ){
       $assessmentSafe = mysqli_real_escape_string($conn, $assessment);
    
            $sql = " UPDATE grades SET mark = $mark, totalMarks = $totalMarks, weight = $weight WHERE assessment = '$assessmentSafe'";
